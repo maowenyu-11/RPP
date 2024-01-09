@@ -213,14 +213,14 @@ class SelectedUserTrainer(Trainer):
 
             pooler_output = res.pooler_output.detach().to(config['device'])
 
-            # 假设你的768维嵌入向量存储在embeddings变量中，形状为(n_samples, 768)
-            embedding = pooler_output.to(config['device'])  # 替换为你的实际嵌入向量
+           
+            embedding = pooler_output.to(config['device'])  
             embeddings[i] = embedding
 
-        # 创建PCA对象，指定目标维度为64
+     
         pca = PCA(n_components=64)
 
-        # 对嵌入向量进行降维
+      
         lowDmat = pca.fit_transform(embeddings.cpu())
         lowDmat = torch.tensor(lowDmat).to(config['device'])
         return lowDmat
