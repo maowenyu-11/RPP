@@ -64,8 +64,8 @@ class Rl_3(SequentialRecommender):
     #     max_seq_len,
     #     max_batch_size,
     # )   
-        base_model= "/data/maowy/llama-2-hf-7b"# decapoda-research/llama-13b-hf
-        lora_weights= "/data/maowy/rlprec/finetune/lora-alpaca"# chansung/gpt4-alpaca-lora-13b、tloen/alpaca-lora-7b
+        base_model= "llama-2-hf-7b"# decapoda-research/llama-13b-hf
+        lora_weights= "lora-alpaca"# chansung/gpt4-alpaca-lora-13b、tloen/alpaca-lora-7b
         assert (
         base_model
     ), "Please specify a --base_model, e.g. --base_model='huggyllama/llama-7b'"
