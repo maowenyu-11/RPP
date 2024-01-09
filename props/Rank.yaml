@@ -6,4 +6,4 @@ temperature: 0.2
 async_dispatch: False
 boots: 1
 # Others
-max_his_len: 5
+ini_len: 5
