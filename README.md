@@ -3,22 +3,28 @@
 # Personalizing Prompts of LLMs in Recommendation with Reinforcement Learning
 
 
-## Requirements
+## 1. Prepare the environment
 
->📋 Prepare the environment to evaluate on ChatGPT and LLaMa2-7b-chat
+ Prepare the environment to evaluate on ChatGPT and LLaMa2-7b-chat
 ```
 git clone https://github.com/maowenyu-11/APPR.git
 cd APPR
 pip install -r requirements.txt
 ```
->📋 Prepare the environment to evaluate on Alpaca
+ Prepare the environment to evaluate on Alpaca
 ```
-git clone https://github.com/maowenyu-11/APPR.git
-cd APPR
-pip install -r requirements_Alpaca.txt
+pip install -r requirements_A.txt
 ```
+## 2. Prepare the pre-trained LLMs
 
->📋 Please download the [graph OOD datasets](https://github.com/divelab/GOOD/) and [OGB datasets](https://ogb.stanford.edu/) as described in the original paper. Create a folder dataset, and then put the datasets into dataset. Then modify the path by specifying --root /dataset
+Insert the API of gpt-3.5-turbo to openai_api.yaml to test the performance of ChatGPT
+
+Download the pre-trained LLaMa2-7B-chat model (<https://ai.meta.com/llama/>)
+
+Download the pre-trained huggingface model of LLaMA2-7B to finetune Alpaca (<https://huggingface.co/meta-llama/Llama-2-7b-hf>)
+
+## 2. Prepare the checkpoints of APPR and finetuned Alpaca
+Put the checkpoints of APPR to the dir path saved/ and the checkpoints of finetuned Alpaca to the dir path checkpoints/
 
 ## Training
 
