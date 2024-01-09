@@ -5,16 +5,17 @@
 
 ## Requirements
 
-Main packages: PyTorch,  To prepare environment:
-
+>📋 Prepare the environment to evaluate on ChatGPT and LLaMa2-7b-chat
 ```
-pytorch==1.10.1
-torch-cluster==1.5.9
-torch-geometric==2.0.3
-torch-scatter==2.0.9
-torch-sparse==0.6.12
-torch-spline-conv==1.2.1
-ogb==1.3.4
+git clone https://github.com/maowenyu-11/APPR.git
+cd APPR
+pip install -r requirements.txt
+```
+>📋 Prepare the environment to evaluate on Alpaca
+```
+git clone https://github.com/maowenyu-11/APPR.git
+cd APPR
+pip install -r requirements_Alpaca.txt
 ```
 
 >📋 Please download the [graph OOD datasets](https://github.com/divelab/GOOD/) and [OGB datasets](https://ogb.stanford.edu/) as described in the original paper. Create a folder dataset, and then put the datasets into dataset. Then modify the path by specifying --root /dataset
