@@ -1,14 +1,14 @@
->📋  A  README.md for code accompanying our paper APPR
+>📋  A  README.md for code accompanying our paper ARPP
 
-# Personalizing Prompts of LLMs in Recommendation with Reinforcement Learning
+# Reinforced Prompt Personalization for Recommendation with Large Language Models
 
 
 ## 1. Prepare the environment
 
  Prepare the environment to evaluate on ChatGPT and LLaMa2-7b-chat
 ```
-git clone https://github.com/maowenyu-11/APPR.git
-cd APPR
+git clone https://github.com/maowenyu-11/RPP.git
+cd RPP
 pip install -r requirements.txt
 ```
  Prepare the environment to evaluate on Alpaca
@@ -25,8 +25,8 @@ Download the pre-trained LLaMa2-7B-chat model (<https://ai.meta.com/llama/>)
 
 Download the pre-trained huggingface model of LLaMA2-7B to finetune Alpaca (<https://huggingface.co/meta-llama/Llama-2-7b-hf>)
 
-## 2. Prepare the checkpoints of APPR and finetuned Alpaca
-Put the checkpoints of APPR to the dir path saved/ and the checkpoints of finetuned Alpaca to the dir path model/
+## 2. Prepare the checkpoints of RPP and finetuned Alpaca
+Put the checkpoints of RPP to the dir path saved/ and the checkpoints of finetuned Alpaca to the dir path model/
 
 ## Training
 
