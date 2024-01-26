@@ -7,7 +7,6 @@
 
  Prepare the environment to evaluate on ChatGPT and LLaMa2-7b-chat
 ```
-git clone https://github.com/maowenyu-11/RPP.git
 cd RPP
 pip install -r requirements.txt
 ```
