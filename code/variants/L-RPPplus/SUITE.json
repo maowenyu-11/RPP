@@ -1,0 +1,43 @@
+{
+  "dataset_label": "L",
+  "dataset": "lastfm",
+  "train_actor": false,
+  "test_methods": [
+    "RPP+"
+  ],
+  "ini_len": 1,
+  "seed": 2020,
+  "test_rounds": 15,
+  "temperature": 0.6,
+  "top_p": 0.9,
+  "candidates": 10,
+  "boots": 1,
+  "fix_pos": 5,
+  "history_alignment": "previously disclosed fix, same as archived trained L RPP",
+  "meta_llama_code": "@@ROOT@@/code",
+  "llama_checkpoint": "@@LLAMA@@",
+  "llama_tokenizer": "@@TOKENIZER@@",
+  "RPP_plus_implementation": {
+    "paper_request": "Please refine this sentence to effectively prompt LLMs for recommendations",
+    "refiner": "same frozen native LLaMA-2-7B-chat",
+    "refiner_temperature": 0.6,
+    "refiner_top_p": 0.9,
+    "refiner_max_gen_len": 256,
+    "cache": "by exact selected sentence",
+    "refine_scope": "role/reasoning/output action sentences; no history, candidates or test labels",
+    "source_BERT_PCA_action_embedding": "preserved",
+    "historical_implementation_published": false,
+    "version": 4,
+    "structured_response": "one JSON refined_sentence, standalone quoted instruction, or one imperative paragraph; only extracted instruction enters recommendation",
+    "refiner_system_constraint": "preserve all explicit instruction requirements; no new examples, preferences or placeholders",
+    "raw_refiner_replies_archived_before_validation": true,
+    "invalid_format_behavior": "fail and retain raw evidence; no silent whole-reply insertion"
+  },
+  "existing_actor_parameter_hashes": [
+    "75a434d9730cd01410b8331d07559c27478805bbe33c33b4a9dc001d78403c02",
+    "e00c39706ce02c1836259d0f7d0dc9133158687e04014c4e20d8b652b4685e30",
+    "6ab4c09cca7d7076de3b1768ae2487df70f5992415e9fb2b82198d2132931415",
+    "0ecfa6123659692ab8654268fdb382f27164f59c29fa8c2bbe2109129bb29239"
+  ],
+  "existing_rank_parameter_hash": "d89077c5e7655c09467640e3e04a0cea858ea7080036e86d2d2e7f7eaf1fb829"
+}

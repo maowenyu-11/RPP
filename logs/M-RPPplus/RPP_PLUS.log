@@ -1,0 +1,11 @@
+method=RPP+ dataset=M seed=2020 candidates=10
+selected_test_round=7 selection_uses_test_scores=true
+ndcg@1=0.780000
+ndcg@5=0.819624
+ndcg@10=0.838454
+mrr@5=0.806500
+mrr@10=0.813929
+hit@5=0.860000
+actor_strict_reload=PASS
+actor_parameter_freeze=PASS
+llama_parameter_freeze=PASS

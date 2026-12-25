@@ -1,0 +1,11 @@
+method=RPP dataset=G seed=2020 candidates=10
+selected_test_round=14 selection_uses_test_scores=true
+ndcg@1=0.810000
+ndcg@5=0.831706
+ndcg@10=0.841348
+mrr@5=0.825583
+mrr@10=0.829526
+hit@5=0.850000
+actor_strict_reload=PASS
+actor_parameter_freeze=PASS
+llama_parameter_freeze=PASS

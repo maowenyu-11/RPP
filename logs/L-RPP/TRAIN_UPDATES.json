@@ -1,0 +1,377 @@
+[
+  {
+    "round": 1,
+    "actor_loss": 2.790900945663452,
+    "critic_loss": 1.3090746402740479,
+    "actor_parameter_hashes": [
+      "dafbe8cade337de739f71bd80c9047e45f70e940074d34bbbfe68e3a86acac2b",
+      "354d631db2f05e6b87d8f3f89bd745071f1edabd5aade5ce7bf477706aa0a442",
+      "ecdda8dccb0dca92824a187c4da19e1da9c7990351b191ca60d9b0ddde7f1ab9",
+      "61086aff5c5d36b5990f913d1304f0c8ea2bebf6dd14e5a9feb07113ef64d539"
+    ],
+    "actor_network_hashes": [
+      "1a48367d007e65d5b8e1e480798eefe7fda91b28529413c384e1ad7a1145ae28",
+      "398e04fcde4832e592febdb51dbdb2c8bc0782804af00dac184d6687a49a10b2",
+      "e3d67cc1e4680112186f0994d5b75c55edfaa5c5ecf343a801fb54d7d0f81b37",
+      "b96aaf1be16a62e275cea28722a780fbc5552e08301730b98cafd5a089c8134b"
+    ],
+    "actor_gradient_norms": [
+      0.16171636233404252,
+      0.20473440236705936,
+      0.16407374981360506,
+      0.27004272195793977
+    ],
+    "llama_frozen": true,
+    "reward": 0.4431
+  },
+  {
+    "round": 2,
+    "actor_loss": 2.475043296813965,
+    "critic_loss": 2.1780338287353516,
+    "actor_parameter_hashes": [
+      "d7074d457298208c1cd5d80a96025b05d181fcd449e2b6f37d9a7e77eb5569a6",
+      "6bed7acdf319faa44021ae2d42d9a3c54babb89a88a345ef45b403f3affb6e5d",
+      "170d4953aaa39da6e1b992faa22bb0fc7590a0d60bbc5089309621e448db21de",
+      "5c955b7062684fc6fcdf2ad5ae5a5fec79ff9afd9c2796bd185b307cefddb98e"
+    ],
+    "actor_network_hashes": [
+      "e191e90f2cdffbe73f1e592887f6b203bb12203ecd517386e4fc110799d5a08f",
+      "c2a1b63a8589165d475baff322f0e36a313fcc4e90617c5523e815704a7d24d0",
+      "c6a3281fbb6ea7571b6ad2d364e3370074d498125986d5cb1ce0d9319d479f32",
+      "07aa627b4864eb926228974f21d5112df0f4cadf3c152c410b9b8675df714ff6"
+    ],
+    "actor_gradient_norms": [
+      0.1649905033171472,
+      0.09113400994970201,
+      0.10839758638528955,
+      0.25357449939732524
+    ],
+    "llama_frozen": true,
+    "reward": 0.3981
+  },
+  {
+    "round": 3,
+    "actor_loss": 2.1452388763427734,
+    "critic_loss": 1.8829959630966187,
+    "actor_parameter_hashes": [
+      "23513dbc491f9324bee69f5ef82b21d4705145c3d36f7b3b95393f91d77df2fa",
+      "ce83bf69693b99a57a6f60ad808d34cecafb99b10de6917e7da7438153946494",
+      "98f5b37282cfc867e03a6e64e20d4b8c0d8122f43c6790fc07a5faab18c2f282",
+      "76478ca5252936b9305eae48ae25c48715476d52a4275ac792f349d18794f11d"
+    ],
+    "actor_network_hashes": [
+      "3df5aa4f6fcc7e436d10aaaafb5add75b2170fceee772e5c15e39780af58e769",
+      "1046bb88d7aececa2f96f26dfc8cf5ef3204e69c83940d348a8b5f56c1aac41c",
+      "b3a48dfed52497fecbdd8e0b133a6ca65d641c0a2a23f3be80ea83484ae24e97",
+      "b35b26d32a00982abf3ca7452848f5e397ba01ccd6d9fb59ffef637e85f86edc"
+    ],
+    "actor_gradient_norms": [
+      0.17262437405358813,
+      0.12716909685155958,
+      0.11663595808292417,
+      0.24498619135556696
+    ],
+    "llama_frozen": true,
+    "reward": 0.3455
+  },
+  {
+    "round": 4,
+    "actor_loss": 3.0766358375549316,
+    "critic_loss": 1.916704535484314,
+    "actor_parameter_hashes": [
+      "1c1e1f1aaa3a76e09821158dc06f031f6bbd05ab174373082d686c3e7aad929a",
+      "38bdc2d56620be08f809adc6ca317d49ea60e1fd1c5d432d91bc23db82afd6f0",
+      "d8aa78a0a2fafc513d9619ac2f423c983ad17563fc764f595dc504a4e3820891",
+      "76909e1b47b7898f0ce7435cfc54febef0c808a7e971dfe4776b47c16411103b"
+    ],
+    "actor_network_hashes": [
+      "0c2c7e943dca0f4cb3478ba14e2da6ffdad47c47e8af5081a35ca5fafcc1f576",
+      "97ce09a8ca5fc3f62d85b646a717f548637a54a62779d6899e932ff8f908855e",
+      "bebbaf3f3696019220eeb496e6b96be6c0086422a380cba15e050b5a503fc51c",
+      "0b8cee35be17639ae4c63e9590a4e28b098819c90963f70668fed5a2fdd7e4f6"
+    ],
+    "actor_gradient_norms": [
+      0.18298278067944504,
+      0.11659355921850786,
+      0.13618433089435375,
+      0.2296296268675544
+    ],
+    "llama_frozen": true,
+    "reward": 0.4926
+  },
+  {
+    "round": 5,
+    "actor_loss": 2.630160331726074,
+    "critic_loss": 1.4540269374847412,
+    "actor_parameter_hashes": [
+      "6849600aeb606258d71396e2fd6a2caac13d463ad52b83126e4147e3378439ab",
+      "890ae38ab424757ef0dc485f7ac7cff7aea543efdb2ac20b08194692d954d0fc",
+      "983a5f5ad3635c4fd254b37de50418d701da6ac61cf053d4936d59efa82c8232",
+      "03d039dbd393498e237686b59ba0672b8f3b28065f84a36e1bb5e9b7a92c2684"
+    ],
+    "actor_network_hashes": [
+      "8608749d41f030461eacc6a980b3a020b1dd6cef78c3ed51e919374fdd1655bb",
+      "d6683ac4a8ab9225e592ffe7522cb9852a6191454576e0090d347e99e93caed7",
+      "c6aaa3050267a6238d6d112d6b23c828801a8699df953c4ba44d55db1d25d798",
+      "d108aa90365b3c9964097f6a7d6d972d692fa5a8163d51559d669d3b54b54c09"
+    ],
+    "actor_gradient_norms": [
+      0.13326460723892808,
+      0.17240389508871493,
+      0.12437520923702483,
+      0.20336549934250583
+    ],
+    "llama_frozen": true,
+    "reward": 0.4237
+  },
+  {
+    "round": 6,
+    "actor_loss": 3.2453505992889404,
+    "critic_loss": 1.2843408584594727,
+    "actor_parameter_hashes": [
+      "9b730d25258d3a1ac7a0f2c93a33941a6081a5d838ec0cd5a05e2bd051eda425",
+      "6a02673a82fd10de70bae4f57802be43513f21ac7c7c2c5230ce95b0171868ec",
+      "66156b948f886e8c06a10633a0bdafb3e908467ebcd3f67e17b5828352c65c2c",
+      "2bc5686f021a9b0d361e28bea0b348dfbc97b9603fe36aaa55022e22dcb514d9"
+    ],
+    "actor_network_hashes": [
+      "e5addf6002d673a023e151ddda32f9b041bc9380b05776fa88d50b93d59f8820",
+      "a519511baf89559cee0ed28cdf1b0a4f0a1c02b76abb79405cbbca6ef7e35546",
+      "6b46c0e56447cc60b7358da3d5be69101d43a316165df1a64be7ceb02ce5eb63",
+      "6337f3e6df38316c3983121edc02e0fc2dc87f8ca14ec8db63b1623b1c1df036"
+    ],
+    "actor_gradient_norms": [
+      0.07908126474417027,
+      0.23766458754739966,
+      0.13429619873488532,
+      0.13502893561838183
+    ],
+    "llama_frozen": true,
+    "reward": 0.5202
+  },
+  {
+    "round": 7,
+    "actor_loss": 5.746469497680664,
+    "critic_loss": 1.322371006011963,
+    "actor_parameter_hashes": [
+      "94ddebefca60a4d6d9e9efe5fae1da587894249475a33732b3eefef4a04cbfd2",
+      "b0a8edf0cac737f7843f712ea7d5259de059facb40a6cf0aaf4618e980f1ce52",
+      "275d7725bd20815d7d4e89eb29ed1377fe1a1a13e1a392f64259e1eaccb38720",
+      "bd487bcc3987c30f95912ef68c8615923b3bbfa4980e22e6b59dd11a9bcb8529"
+    ],
+    "actor_network_hashes": [
+      "fc3fdb1683390339167303461b5f63dcf23e015f689ec4800afb83582e3ccfa3",
+      "edb4c5c86bd383177c9c27e12bb629bf8a9a41d1146c8da73907c733c5875670",
+      "eafe68ca4954daaa87194f9fb9717070188d7c173a9fb9c123708f844843363c",
+      "06bc69a18da2f466eda871ba697531905ed15186187792d1e966c6e10d18464d"
+    ],
+    "actor_gradient_norms": [
+      0.13883746885607376,
+      0.11652610807378905,
+      0.154918436151356,
+      0.12968605149132337
+    ],
+    "llama_frozen": true,
+    "reward": 0.9213
+  },
+  {
+    "round": 8,
+    "actor_loss": 2.1303019523620605,
+    "critic_loss": 1.3528574705123901,
+    "actor_parameter_hashes": [
+      "3eec27342d7f0bd3c066dc6dc1e96ea4699c461c3a979c2b8a5c60b57b4db89e",
+      "1760096de5d9005a1e40c7f238074c7e8a68839a6a49a1a93665a8b52313f9ed",
+      "1cf1fae72194f1c77b828f3252c9779eb684c873cd2aefbc7e1b691e92c78f81",
+      "d72c2e47195547b4015a4eab5180925a3af6265d42873762873d1170dfae44d6"
+    ],
+    "actor_network_hashes": [
+      "3ef8263191e2d98bfe0d945e79f4cfdb292c1f676b3db67c2ca28b20784001b9",
+      "5c9e935f0670434dbdde1bee08ad87c165acd1e8915f7cdc9b0fecf149a608ab",
+      "9d0dc11038adc1e832e26113ad203d8f56cab7f42210ccdc3c9cb9434a4ecb8c",
+      "edd9365c021a8ac8a9c0c4e347a13901fcbd01f94a153ca9c8326a94395561f2"
+    ],
+    "actor_gradient_norms": [
+      0.13457197117717556,
+      0.0814257562945365,
+      0.09508088145250987,
+      0.07796229485345234
+    ],
+    "llama_frozen": true,
+    "reward": 0.3421
+  },
+  {
+    "round": 9,
+    "actor_loss": 2.2966129779815674,
+    "critic_loss": 1.2576953172683716,
+    "actor_parameter_hashes": [
+      "b970bfeed2c4ca3341f1cb3c9837c2d30e00e48521b7c9a11cc543021d478812",
+      "9ae326a3f2d5a5d6fa7d1af166aff02066b6b1630c72e444c87279316f7fad67",
+      "fd262255f998c2cd8d013dbee24ae13ad94e1d9be5f057887c7721df0d83cf2b",
+      "ba693624b1c12884d69923bd1e220e6b0821c1a16f1dd83e10cf1c127c0a925e"
+    ],
+    "actor_network_hashes": [
+      "4d0f203e4e7c8cf1e80c09b8306d76076e85f31272ec5949130d74991c5c748b",
+      "7049a87a9fde27340617055308e3edfb7cc9ee8fc04ea7f9b24d8da62ce04cac",
+      "7cc9b36b70a8b6294a3a1f5ff2be364cb2afe745ff9f05bd393847987e26c29e",
+      "ead405eaca21e84ea6cf0e02b8215f6c92f866dfcffb46c4d51b703e80f51c03"
+    ],
+    "actor_gradient_norms": [
+      0.11376694980238526,
+      0.11319466762783904,
+      0.09727818800997143,
+      0.06621976747120431
+    ],
+    "llama_frozen": true,
+    "reward": 0.366
+  },
+  {
+    "round": 10,
+    "actor_loss": 2.505587339401245,
+    "critic_loss": 1.195061206817627,
+    "actor_parameter_hashes": [
+      "cd2b367cb0fb63ac4917fa0a45b8dfe7eba9cdd796ffcd2f37046805e4c5e5f0",
+      "9d3dcf2b1fde95f921634029db5d84dc8d59b7b11bef24f43c32d7e1040ca6d2",
+      "4a816632680c0f444053fff70365296424703fc92ab5d6069fca8d2d4a3d45b7",
+      "311a3c5f2aedc2f0c0766a1695f211b9ee75692f766883185151a90a3a1c9eaa"
+    ],
+    "actor_network_hashes": [
+      "a576dbd4cfe1a2d0075fe0e4b5d29902ad22d3fd98d20baea683212ba0e2e34b",
+      "5b76ed99f3b10df32c87ae829bc1fd3fb5a3b9b448fad7e29138c859e19bb60c",
+      "e70deceb65e3d7c9cd4f7fd485b3ff30f2d97ad1d64894481e2a04375819082b",
+      "7e0b8ab8f40ca5973d86c9ab8064638ac401c6c559df3b43a881014a52e5c178"
+    ],
+    "actor_gradient_norms": [
+      0.13921101502416305,
+      0.11166141681533437,
+      0.08662144319244482,
+      0.11004144910863022
+    ],
+    "llama_frozen": true,
+    "reward": 0.4037
+  },
+  {
+    "round": 11,
+    "actor_loss": 2.2919673919677734,
+    "critic_loss": 1.1387617588043213,
+    "actor_parameter_hashes": [
+      "328393febda374df52ce3b8407ece3aed615f1df79c54affef5a41f4974d04af",
+      "d92d588354681fe57be12c3052d6a546f1688d7a529540e0c4176d89480afce5",
+      "0594bf5f29cc5b95161762b23291fa2f5c5fe575abe08796fbfb741db433d4c9",
+      "06cb0a22e31de941bb5a41810fe28f4110278b9ea3ff7b9109750e88af572172"
+    ],
+    "actor_network_hashes": [
+      "27e17b229bfddc81498b0a6890d1eaca7c20002402f92e4b46706137b0e1b0ec",
+      "33f59223a218f9494fce32d2a732b0823a515575b7b423bdb42fed9fcf935f0a",
+      "da3ee8157e14c79b95ee89a3b96ce281756f2cdc39118fe95d2af7bf9ad4d785",
+      "b52d90f0c4c88cc3140b91a4dc0e55d1ac3c76290d36b5e55c73e5447a70b5fe"
+    ],
+    "actor_gradient_norms": [
+      0.1453273835830906,
+      0.11283648464783613,
+      0.1274138418300816,
+      0.10132426193003215
+    ],
+    "llama_frozen": true,
+    "reward": 0.3684
+  },
+  {
+    "round": 12,
+    "actor_loss": 4.179343223571777,
+    "critic_loss": 1.0094172954559326,
+    "actor_parameter_hashes": [
+      "49c7c5a9acad116ed96d1213d41609ad003f0395093451a397c3ce2f80f271f4",
+      "58e1880f373812e9acd09577fbc0e552e54bf449517aa2bed5c841aa2016b72c",
+      "2e3bd5353af80c39462c9412673e783c8245714009ce17be0ea1f58c760fa2e4",
+      "ccc7560b5ec0909c86cc3a3e21420282565b47648906cd20d64826780205bf74"
+    ],
+    "actor_network_hashes": [
+      "a718028a6fd6f874e0bc46b4da22e0b7e5eb0e1ddbf475994f87fa2eef17a70f",
+      "de19718f2600bc546732165a25c8cb26301c7557a826b745d7760f5962d4f613",
+      "59177b74349f4c63268438d5ede7e2fe4918d639beb17b5eb32059908bf69cd6",
+      "8a35709d01cc894d9f03798aa75b6a450f21c64ca95cd221e1dcff4cc385c5f4"
+    ],
+    "actor_gradient_norms": [
+      0.08640498666142621,
+      0.12549734291615092,
+      0.11883251468697044,
+      0.08865001822386277
+    ],
+    "llama_frozen": true,
+    "reward": 0.6737
+  },
+  {
+    "round": 13,
+    "actor_loss": 2.064412832260132,
+    "critic_loss": 1.0149980783462524,
+    "actor_parameter_hashes": [
+      "86df9a86c82a75b4eeda4cdec6ea922e6d64e701dd029f87ec6fcb90fee16e44",
+      "6e8f575ecdbbd8c2443af4c8852728b0080136053cdbb52d2ae000968a97c912",
+      "5f0706c482ace2d0501344acd64c6d38c8bc77516a4d06d0fbcaeb8abeee0c7a",
+      "8465addeca9e4438a809e57b6a64d67b64e285c447a7fb341b89002899239e06"
+    ],
+    "actor_network_hashes": [
+      "259ee5b8ac879eea109ee14d0d3236024d24755f239fc328a734eb57690c803b",
+      "83951483daaecad6ba25c78d08353ae76952717785eeae233616fcafbc373a94",
+      "0f53d14ddcf5bb05961b88491e94e028b9ab9d337694c9571615c0e5a786944b",
+      "c58a40ad4ed8242ec281c8f5e5f9279235431d384417bc109f2cf32d39a7ceed"
+    ],
+    "actor_gradient_norms": [
+      0.13854082410334034,
+      0.09846309407073583,
+      0.11944885876190847,
+      0.11963350909973247
+    ],
+    "llama_frozen": true,
+    "reward": 0.3256
+  },
+  {
+    "round": 14,
+    "actor_loss": 5.596814155578613,
+    "critic_loss": 0.9779071807861328,
+    "actor_parameter_hashes": [
+      "6a2ad7623482ff9851f908509cea00b1496531a1c84750b40429af643602d165",
+      "096309c04ebf739e658a5e4dfff44801924d6b910e05a3e52daebe387bf20046",
+      "897f58a7fc28682ff688047d75ce6195e02718a1c25700759b8ae898717b5d81",
+      "6da8f342c514416e165fe8442828f0c8528d166c2e6314ef311b4268a970dfdd"
+    ],
+    "actor_network_hashes": [
+      "29e722e7136f4621093e98c27477a5c012631a7ffc6a970edc4ad071aba6d7a1",
+      "141fa88ae2eaca8bea1fc7eba43061ac82445918a1b1136aa9999264f0da84d8",
+      "fa5e0e011e7dcad77e56a561545d5a01dfd9a52639e7bb059fb3abe883e477d3",
+      "004fe41ae4465a9ee4d5db32839518980d0ba626f539f482aad8a4e0fe09d01a"
+    ],
+    "actor_gradient_norms": [
+      0.1843840647091597,
+      0.16784000626215523,
+      0.18727585065381067,
+      0.14449332539507914
+    ],
+    "llama_frozen": true,
+    "reward": 0.9028
+  },
+  {
+    "round": 15,
+    "actor_loss": 1.99674654006958,
+    "critic_loss": 0.6988580226898193,
+    "actor_parameter_hashes": [
+      "75a434d9730cd01410b8331d07559c27478805bbe33c33b4a9dc001d78403c02",
+      "e00c39706ce02c1836259d0f7d0dc9133158687e04014c4e20d8b652b4685e30",
+      "6ab4c09cca7d7076de3b1768ae2487df70f5992415e9fb2b82198d2132931415",
+      "0ecfa6123659692ab8654268fdb382f27164f59c29fa8c2bbe2109129bb29239"
+    ],
+    "actor_network_hashes": [
+      "d970c3823daecb4e97670ea87b1bde8cf328f0fbe1ee993523dd5ff95237fcc1",
+      "770d45cd0dbb594f034d562816a7ab01cb3777fd8139682ef6ee9d3b06049912",
+      "acea3d2b7f66b9bc7d16fe3424b4e9f1b0c84fe6b7aa4632b3ec6741d4301d09",
+      "d561cf4e0f9472d7e1d27ac93731094a57bec3c9780c6f90df65bd9f06ad006c"
+    ],
+    "actor_gradient_norms": [
+      0.09897420267170685,
+      0.11170911456660006,
+      0.0868594086179996,
+      0.053191592891604765
+    ],
+    "llama_frozen": true,
+    "reward": 0.3194
+  }
+]

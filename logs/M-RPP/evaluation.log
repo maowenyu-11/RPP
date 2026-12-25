@@ -1,0 +1,711 @@
+{"event": "CANDIDATE_CONTRACT", "candidates": 10, "dataset_label": "M"}
+> initializing model parallel with size 1
+> initializing ddp with size 1
+> initializing pipeline with size 1
+/usr/local/lib/python3.12/dist-packages/torch/__init__.py:1323: UserWarning: torch.set_default_tensor_type() is deprecated as of PyTorch 2.1, please use torch.set_default_dtype() and torch.set_default_device() as alternatives. (Triggered internally at [REDACTED_PATH]:434.)
+  _C._set_default_tensor_type(t)
+Loaded in 5.66 seconds
+{"event": "LLAMA_READY", "dataset_label": "M", "GPU": "NVIDIA L20X", "training_LLaMA": false}
+['props/Rank.yaml', 'props/ml-1m.yaml', 'openai_api.yaml', 'props/overall.yaml', 'props/lightGCN.yaml']
+command line args [@@BUNDLE@@] will not be used in RecBole
+24 Dec 20:14    INFO  
+General Hyper Parameters:
+gpu_id = 0
+use_gpu = True
+seed = 2020
+state = INFO
+reproducibility = True
+data_path = @@BUNDLE@@/RPP/dataset/ml-1m
+checkpoint_dir = saved
+show_progress = False
+save_dataset = False
+dataset_save_path = None
+save_dataloaders = False
+dataloaders_save_path = None
+log_wandb = False
+
+Training Hyper Parameters:
+epochs = 20
+train_batch_size = 4096
+learner = adam
+learning_rate = 0.001
+train_neg_sample_args = {'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}
+eval_step = 1
+stopping_step = 10
+clip_grad_norm = None
+weight_decay = 0.0
+loss_decimal_place = 4
+
+Evaluation Hyper Parameters:
+eval_args = {'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'mode': 'full', 'group_by': 'user'}
+repeatable = True
+metrics = ['NDCG', 'MRR', 'Hit']
+topk = [1, 5, 10]
+valid_metric = NDCG@10
+valid_metric_bigger = True
+eval_batch_size = 100
+metric_decimal_place = 4
+
+Dataset Hyper Parameters:
+field_separator = 	
+seq_separator =  
+USER_ID_FIELD = user_id
+ITEM_ID_FIELD = item_id
+RATING_FIELD = rating
+TIME_FIELD = timestamp
+seq_len = None
+LABEL_FIELD = label
+threshold = None
+NEG_PREFIX = neg_
+load_col = {'inter': ['user_id', 'item_id', 'timestamp']}
+unload_col = None
+unused_col = None
+additional_feat_suffix = None
+rm_dup_inter = None
+val_interval = None
+filter_inter_by_user_or_item = True
+user_inter_num_interval = [0,inf)
+item_inter_num_interval = [0,inf)
+alias_of_user_id = None
+alias_of_item_id = None
+alias_of_entity_id = None
+alias_of_relation_id = None
+preload_weight = None
+normalize_field = None
+normalize_all = None
+ITEM_LIST_LENGTH_FIELD = item_length
+LIST_SUFFIX = _list
+MAX_ITEM_LIST_LENGTH = 50
+POSITION_FIELD = position_id
+HEAD_ENTITY_ID_FIELD = head_id
+TAIL_ENTITY_ID_FIELD = tail_id
+RELATION_ID_FIELD = relation_id
+ENTITY_ID_FIELD = entity_id
+benchmark_filename = None
+
+Other Hyper Parameters: 
+worker = 0
+wandb_project = recbole
+shuffle = True
+require_pow = False
+enable_amp = False
+enable_scaler = False
+transform = None
+numerical_features = []
+discretization = None
+kg_reverse_r = False
+entity_kg_num_interval = [0,inf)
+relation_kg_num_interval = [0,inf)
+MODEL_TYPE = ModelType.SEQUENTIAL
+api_name = gpt-3.5-turbo
+max_tokens = 1024
+api_batch = 50
+temperature = 0.2
+async_dispatch = False
+boots = 1
+ini_len = 1
+api_key = [REDACTED]
+api_base = [REDACTED]
+loss_type = CE
+selected_user_suffix = test
+recall_budget = 10
+has_gt = True
+fix_pos = 5
+gamma = 0.95
+n_layers = 2
+embedding_size = 64
+MODEL_INPUT_TYPE = InputType.POINTWISE
+eval_type = EvaluatorType.RANKING
+single_spec = True
+local_rank = 0
+device = cuda
+eval_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+
+
+[REDACTED_PATH] FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+[REDACTED_PATH] FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+24 Dec 20:14    INFO  ml-1m
+The number of users: 6041
+Average actions of users: 165.5975165562914
+The number of items: 3707
+Average actions of items: 269.88909875876953
+The number of inters: 1000209
+The sparsity of the dataset: 95.53358229599758%
+Remain Fields: ['user_id', 'item_id', 'timestamp']
+24 Dec 20:14    INFO  [Training]: train_batch_size = [4096] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+24 Dec 20:14    INFO  [Evaluation]: eval_batch_size = [100] eval_args: [{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'mode': 'full', 'group_by': 'user'}]
+24 Dec 20:14    INFO  Avg. t = 16.958996493121123
+{"event": "EFFECTIVE_CONFIG", "phase": "test", "candidates": 10}
+@@BUNDLE@@/RPP/model/backbone.py:100: UserWarning: torch.sparse.SparseTensor(indices, values, shape, *, device=) is deprecated.  Please use torch.sparse_coo_tensor(indices, values, shape, dtype=, device=). (Triggered internally at [REDACTED_PATH]:654.)
+  SparseL = torch.sparse.FloatTensor(i, data, torch.Size(L.shape))
+24 Dec 20:14    INFO  Loading from @@BUNDLE@@/RPP/saved/pretrained-ml-1m.pth
+24 Dec 20:14    INFO  Rl_2(
+  (fake_fn): Linear(in_features=1, out_features=1, bias=True)
+)
+Trainable parameters: 2
+24 Dec 20:14    INFO  Has ground truth.
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 14838.69it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+[REDACTED_PATH] UserWarning: 1Torch was not compiled with memory efficient attention. (Triggered internally at [REDACTED_PATH]:848.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+24 Dec 20:14    INFO  Launch LlaMa
+24 Dec 20:15    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 3746.22it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 1, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.055, "ndcg@5": 0.351, "ndcg@10": 0.3984, "mrr@1": 0.055, "mrr@5": 0.2517, "mrr@10": 0.2705, "hit@1": 0.055, "hit@5": 0.655, "hit@10": 0.805}, "requested_metrics": {"ndcg@1": 0.055, "ndcg@5": 0.3510180233086821, "ndcg@10": 0.3983664053899836, "mrr@5": 0.2516666666666667, "mrr@10": 0.2705198412698413, "hit@5": 0.655}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 34, "source": "@@BUNDLE@@/test-round-01.jsonl"}
+24 Dec 20:15    INFO  test result: OrderedDict({'ndcg@1': 0.055, 'ndcg@5': 0.351, 'ndcg@10': 0.3984, 'mrr@1': 0.055, 'mrr@5': 0.2517, 'mrr@10': 0.2705, 'hit@1': 0.055, 'hit@5': 0.655, 'hit@10': 0.805})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 15071.43it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:15    INFO  Launch LlaMa
+24 Dec 20:17    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 3398.55it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 2, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.055, "ndcg@5": 0.2519, "ndcg@10": 0.3932, "mrr@1": 0.055, "mrr@5": 0.1819, "mrr@10": 0.2443, "hit@1": 0.055, "hit@5": 0.47, "hit@10": 0.885}, "requested_metrics": {"ndcg@1": 0.055, "ndcg@5": 0.2519076710038605, "ndcg@10": 0.3932061571091668, "mrr@5": 0.18191666666666667, "mrr@10": 0.24433730158730158, "hit@5": 0.47}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 27, "source": "@@BUNDLE@@/test-round-02.jsonl"}
+24 Dec 20:17    INFO  test result: OrderedDict({'ndcg@1': 0.055, 'ndcg@5': 0.2519, 'ndcg@10': 0.3932, 'mrr@1': 0.055, 'mrr@5': 0.1819, 'mrr@10': 0.2443, 'hit@1': 0.055, 'hit@5': 0.47, 'hit@10': 0.885})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 13620.08it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:17    INFO  Launch LlaMa
+24 Dec 20:18    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 3157.11it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 3, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.025, "ndcg@5": 0.1606, "ndcg@10": 0.3362, "mrr@1": 0.025, "mrr@5": 0.1111, "mrr@10": 0.1859, "hit@1": 0.025, "hit@5": 0.315, "hit@10": 0.845}, "requested_metrics": {"ndcg@1": 0.025, "ndcg@5": 0.16059824622135882, "ndcg@10": 0.3362332330292422, "mrr@5": 0.11108333333333333, "mrr@10": 0.1859246031746032, "hit@5": 0.315}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 36, "source": "@@BUNDLE@@/test-round-03.jsonl"}
+24 Dec 20:18    INFO  test result: OrderedDict({'ndcg@1': 0.025, 'ndcg@5': 0.1606, 'ndcg@10': 0.3362, 'mrr@1': 0.025, 'mrr@5': 0.1111, 'mrr@10': 0.1859, 'hit@1': 0.025, 'hit@5': 0.315, 'hit@10': 0.845})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 12675.25it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:18    INFO  Launch LlaMa
+24 Dec 20:18    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2991.08it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 4, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.115, "ndcg@5": 0.3685, "ndcg@10": 0.4039, "mrr@1": 0.115, "mrr@5": 0.2828, "mrr@10": 0.2973, "hit@1": 0.115, "hit@5": 0.63, "hit@10": 0.74}, "requested_metrics": {"ndcg@1": 0.115, "ndcg@5": 0.36846407713902485, "ndcg@10": 0.4038559789886754, "mrr@5": 0.28275, "mrr@10": 0.2972599206349206, "hit@5": 0.63}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 41, "source": "@@BUNDLE@@/test-round-04.jsonl"}
+24 Dec 20:18    INFO  test result: OrderedDict({'ndcg@1': 0.115, 'ndcg@5': 0.3685, 'ndcg@10': 0.4039, 'mrr@1': 0.115, 'mrr@5': 0.2828, 'mrr@10': 0.2973, 'hit@1': 0.115, 'hit@5': 0.63, 'hit@10': 0.74})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 11653.92it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:18    INFO  Launch LlaMa
+24 Dec 20:19    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2761.02it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 5, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.08, "ndcg@5": 0.3333, "ndcg@10": 0.367, "mrr@1": 0.08, "mrr@5": 0.2424, "mrr@10": 0.2562, "hit@1": 0.08, "hit@5": 0.615, "hit@10": 0.72}, "requested_metrics": {"ndcg@1": 0.08, "ndcg@5": 0.33328082979013357, "ndcg@10": 0.3669757555623946, "mrr@5": 0.24241666666666667, "mrr@10": 0.2561904761904762, "hit@5": 0.615}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 32, "source": "@@BUNDLE@@/test-round-05.jsonl"}
+24 Dec 20:19    INFO  test result: OrderedDict({'ndcg@1': 0.08, 'ndcg@5': 0.3333, 'ndcg@10': 0.367, 'mrr@1': 0.08, 'mrr@5': 0.2424, 'mrr@10': 0.2562, 'hit@1': 0.08, 'hit@5': 0.615, 'hit@10': 0.72})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 10854.12it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:19    INFO  Launch LlaMa
+24 Dec 20:21    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2519.09it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 6, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.145, "ndcg@5": 0.458, "ndcg@10": 0.4894, "mrr@1": 0.145, "mrr@5": 0.3694, "mrr@10": 0.3818, "hit@1": 0.145, "hit@5": 0.72, "hit@10": 0.82}, "requested_metrics": {"ndcg@1": 0.145, "ndcg@5": 0.45800175030151236, "ndcg@10": 0.48938407589167726, "mrr@5": 0.3694166666666666, "mrr@10": 0.38182539682539685, "hit@5": 0.72}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 50, "source": "@@BUNDLE@@/test-round-06.jsonl"}
+24 Dec 20:21    INFO  test result: OrderedDict({'ndcg@1': 0.145, 'ndcg@5': 0.458, 'ndcg@10': 0.4894, 'mrr@1': 0.145, 'mrr@5': 0.3694, 'mrr@10': 0.3818, 'hit@1': 0.145, 'hit@5': 0.72, 'hit@10': 0.82})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 10074.95it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:21    INFO  Launch LlaMa
+24 Dec 20:22    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2369.16it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 7, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.78, "ndcg@5": 0.8309, "ndcg@10": 0.8486, "mrr@1": 0.78, "mrr@5": 0.8162, "mrr@10": 0.8236, "hit@1": 0.78, "hit@5": 0.875, "hit@10": 0.93}, "requested_metrics": {"ndcg@1": 0.78, "ndcg@5": 0.8308711906498034, "ndcg@10": 0.8486327452134406, "mrr@5": 0.81625, "mrr@10": 0.8235734126984127, "hit@5": 0.875}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 37, "source": "@@BUNDLE@@/test-round-07.jsonl"}
+24 Dec 20:22    INFO  test result: OrderedDict({'ndcg@1': 0.78, 'ndcg@5': 0.8309, 'ndcg@10': 0.8486, 'mrr@1': 0.78, 'mrr@5': 0.8162, 'mrr@10': 0.8236, 'hit@1': 0.78, 'hit@5': 0.875, 'hit@10': 0.93})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 8713.63it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:22    INFO  Launch LlaMa
+24 Dec 20:23    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2261.21it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 8, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.05, "ndcg@5": 0.2118, "ndcg@10": 0.3331, "mrr@1": 0.05, "mrr@5": 0.1557, "mrr@10": 0.2057, "hit@1": 0.05, "hit@5": 0.385, "hit@10": 0.76}, "requested_metrics": {"ndcg@1": 0.05, "ndcg@5": 0.21180972756903377, "ndcg@10": 0.3330749845888872, "mrr@5": 0.15575, "mrr@10": 0.20571626984126984, "hit@5": 0.385}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 49, "source": "@@BUNDLE@@/test-round-08.jsonl"}
+24 Dec 20:23    INFO  test result: OrderedDict({'ndcg@1': 0.05, 'ndcg@5': 0.2118, 'ndcg@10': 0.3331, 'mrr@1': 0.05, 'mrr@5': 0.1557, 'mrr@10': 0.2057, 'hit@1': 0.05, 'hit@5': 0.385, 'hit@10': 0.76})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 8938.31it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:23    INFO  Launch LlaMa
+24 Dec 20:24    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2153.79it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 9, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.03, "ndcg@5": 0.2547, "ndcg@10": 0.3099, "mrr@1": 0.03, "mrr@5": 0.1689, "mrr@10": 0.1928, "hit@1": 0.03, "hit@5": 0.525, "hit@10": 0.69}, "requested_metrics": {"ndcg@1": 0.03, "ndcg@5": 0.25467156454736745, "ndcg@10": 0.3098938352065022, "mrr@5": 0.16891666666666666, "mrr@10": 0.19281349206349205, "hit@5": 0.525}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 57, "source": "@@BUNDLE@@/test-round-09.jsonl"}
+24 Dec 20:24    INFO  test result: OrderedDict({'ndcg@1': 0.03, 'ndcg@5': 0.2547, 'ndcg@10': 0.3099, 'mrr@1': 0.03, 'mrr@5': 0.1689, 'mrr@10': 0.1928, 'hit@1': 0.03, 'hit@5': 0.525, 'hit@10': 0.69})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 8545.85it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:24    INFO  Launch LlaMa
+24 Dec 20:26    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2064.17it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 10, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.03, "ndcg@5": 0.2514, "ndcg@10": 0.3025, "mrr@1": 0.03, "mrr@5": 0.1704, "mrr@10": 0.1922, "hit@1": 0.03, "hit@5": 0.505, "hit@10": 0.66}, "requested_metrics": {"ndcg@1": 0.03, "ndcg@5": 0.2513778098210264, "ndcg@10": 0.30251786670873027, "mrr@5": 0.1704166666666667, "mrr@10": 0.192156746031746, "hit@5": 0.505}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 52, "source": "@@BUNDLE@@/test-round-10.jsonl"}
+24 Dec 20:26    INFO  test result: OrderedDict({'ndcg@1': 0.03, 'ndcg@5': 0.2514, 'ndcg@10': 0.3025, 'mrr@1': 0.03, 'mrr@5': 0.1704, 'mrr@10': 0.1922, 'hit@1': 0.03, 'hit@5': 0.505, 'hit@10': 0.66})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 8010.05it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:26    INFO  Launch LlaMa
+24 Dec 20:27    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+ 98%|█████████▊| 196/200 [00:00<00:00, 1951.58it/s]
+100%|██████████| 200/200 [00:00<00:00, 1949.95it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 11, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.03, "ndcg@5": 0.1498, "ndcg@10": 0.279, "mrr@1": 0.03, "mrr@5": 0.1065, "mrr@10": 0.1635, "hit@1": 0.03, "hit@5": 0.285, "hit@10": 0.665}, "requested_metrics": {"ndcg@1": 0.03, "ndcg@5": 0.1497927466181152, "ndcg@10": 0.27899172043573095, "mrr@5": 0.1065, "mrr@10": 0.16354960317460318, "hit@5": 0.285}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 56, "source": "@@BUNDLE@@/test-round-11.jsonl"}
+24 Dec 20:27    INFO  test result: OrderedDict({'ndcg@1': 0.03, 'ndcg@5': 0.1498, 'ndcg@10': 0.279, 'mrr@1': 0.03, 'mrr@5': 0.1065, 'mrr@10': 0.1635, 'hit@1': 0.03, 'hit@5': 0.285, 'hit@10': 0.665})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 7622.96it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:27    INFO  Launch LlaMa
+24 Dec 20:28    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+ 92%|█████████▎| 185/200 [00:00<00:00, 1845.57it/s]
+100%|██████████| 200/200 [00:00<00:00, 1843.32it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 12, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.3, "ndcg@5": 0.603, "ndcg@10": 0.6134, "mrr@1": 0.3, "mrr@5": 0.5372, "mrr@10": 0.541, "hit@1": 0.3, "hit@5": 0.79, "hit@10": 0.825}, "requested_metrics": {"ndcg@1": 0.3, "ndcg@5": 0.6030060359336956, "ndcg@10": 0.6133626082417435, "mrr@5": 0.53725, "mrr@10": 0.5409722222222222, "hit@5": 0.79}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 52, "source": "@@BUNDLE@@/test-round-12.jsonl"}
+24 Dec 20:28    INFO  test result: OrderedDict({'ndcg@1': 0.3, 'ndcg@5': 0.603, 'ndcg@10': 0.6134, 'mrr@1': 0.3, 'mrr@5': 0.5372, 'mrr@10': 0.541, 'hit@1': 0.3, 'hit@5': 0.79, 'hit@10': 0.825})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 7179.26it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:28    INFO  Launch LlaMa
+24 Dec 20:30    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+ 88%|████████▊ | 176/200 [00:00<00:00, 1756.65it/s]
+100%|██████████| 200/200 [00:00<00:00, 1749.65it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 13, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.025, "ndcg@5": 0.1301, "ndcg@10": 0.2861, "mrr@1": 0.025, "mrr@5": 0.0916, "mrr@10": 0.1536, "hit@1": 0.025, "hit@5": 0.25, "hit@10": 0.745}, "requested_metrics": {"ndcg@1": 0.025, "ndcg@5": 0.1300558660131692, "ndcg@10": 0.28607452859687243, "mrr@5": 0.09158333333333334, "mrr@10": 0.1535615079365079, "hit@5": 0.25}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 69, "source": "@@BUNDLE@@/test-round-13.jsonl"}
+24 Dec 20:30    INFO  test result: OrderedDict({'ndcg@1': 0.025, 'ndcg@5': 0.1301, 'ndcg@10': 0.2861, 'mrr@1': 0.025, 'mrr@5': 0.0916, 'mrr@10': 0.1536, 'hit@1': 0.025, 'hit@5': 0.25, 'hit@10': 0.745})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 6876.70it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:30    INFO  Launch LlaMa
+24 Dec 20:31    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+ 84%|████████▍ | 169/200 [00:00<00:00, 1687.49it/s]
+100%|██████████| 200/200 [00:00<00:00, 1684.54it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 14, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.72, "ndcg@5": 0.7514, "ndcg@10": 0.7771, "mrr@1": 0.72, "mrr@5": 0.742, "mrr@10": 0.7524, "hit@1": 0.72, "hit@5": 0.78, "hit@10": 0.86}, "requested_metrics": {"ndcg@1": 0.72, "ndcg@5": 0.7514485374923657, "ndcg@10": 0.7770667344333022, "mrr@5": 0.742, "mrr@10": 0.7524285714285714, "hit@5": 0.78}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 63, "source": "@@BUNDLE@@/test-round-14.jsonl"}
+24 Dec 20:31    INFO  test result: OrderedDict({'ndcg@1': 0.72, 'ndcg@5': 0.7514, 'ndcg@10': 0.7771, 'mrr@1': 0.72, 'mrr@5': 0.742, 'mrr@10': 0.7524, 'hit@1': 0.72, 'hit@5': 0.78, 'hit@10': 0.86})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 6600.94it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:31    INFO  Launch LlaMa
+24 Dec 20:33    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+ 80%|████████  | 160/200 [00:00<00:00, 1598.23it/s]
+100%|██████████| 200/200 [00:00<00:00, 1594.48it/s]
+{"event": "ACTOR_TEST_ROUND", "round": 15, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.025, "ndcg@5": 0.1465, "ndcg@10": 0.3021, "mrr@1": 0.025, "mrr@5": 0.1062, "mrr@10": 0.1705, "hit@1": 0.025, "hit@5": 0.27, "hit@10": 0.75}, "requested_metrics": {"ndcg@1": 0.025, "ndcg@5": 0.14650440688122512, "ndcg@10": 0.30214301184086056, "mrr@5": 0.10616666666666667, "mrr@10": 0.17053373015873016, "hit@5": 0.27}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 69, "source": "@@BUNDLE@@/test-round-15.jsonl"}
+24 Dec 20:33    INFO  test result: OrderedDict({'ndcg@1': 0.025, 'ndcg@5': 0.1465, 'ndcg@10': 0.3021, 'mrr@1': 0.025, 'mrr@5': 0.1062, 'mrr@10': 0.1705, 'hit@1': 0.025, 'hit@5': 0.27, 'hit@10': 0.75})
+{"event": "METHOD_COMPLETE", "method": "RPP", "selected": {"round": 7, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.78, "ndcg@5": 0.8309, "ndcg@10": 0.8486, "mrr@1": 0.78, "mrr@5": 0.8162, "mrr@10": 0.8236, "hit@1": 0.78, "hit@5": 0.875, "hit@10": 0.93}, "requested_metrics": {"ndcg@1": 0.78, "ndcg@5": 0.8308711906498034, "ndcg@10": 0.8486327452134406, "mrr@5": 0.81625, "mrr@10": 0.8235734126984127, "hit@5": 0.875}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 37, "source": "@@BUNDLE@@/test-round-07.jsonl"}}
+['props/Rank.yaml', 'props/ml-1m.yaml', 'openai_api.yaml', 'props/overall.yaml', 'props/lightGCN.yaml']
+24 Dec 20:33    WARNING  command line args [@@BUNDLE@@] will not be used in RecBole
+24 Dec 20:33    INFO  
+General Hyper Parameters:
+gpu_id = 0
+use_gpu = True
+seed = 2020
+state = INFO
+reproducibility = True
+data_path = @@BUNDLE@@/RPP/dataset/ml-1m
+checkpoint_dir = saved
+show_progress = False
+save_dataset = False
+dataset_save_path = None
+save_dataloaders = False
+dataloaders_save_path = None
+log_wandb = False
+
+Training Hyper Parameters:
+epochs = 20
+train_batch_size = 4096
+learner = adam
+learning_rate = 0.001
+train_neg_sample_args = {'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}
+eval_step = 1
+stopping_step = 10
+clip_grad_norm = None
+weight_decay = 0.0
+loss_decimal_place = 4
+
+Evaluation Hyper Parameters:
+eval_args = {'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'mode': 'full', 'group_by': 'user'}
+repeatable = True
+metrics = ['NDCG', 'MRR', 'Hit']
+topk = [1, 5, 10]
+valid_metric = NDCG@10
+valid_metric_bigger = True
+eval_batch_size = 100
+metric_decimal_place = 4
+
+Dataset Hyper Parameters:
+field_separator = 	
+seq_separator =  
+USER_ID_FIELD = user_id
+ITEM_ID_FIELD = item_id
+RATING_FIELD = rating
+TIME_FIELD = timestamp
+seq_len = None
+LABEL_FIELD = label
+threshold = None
+NEG_PREFIX = neg_
+load_col = {'inter': ['user_id', 'item_id', 'timestamp']}
+unload_col = None
+unused_col = None
+additional_feat_suffix = None
+rm_dup_inter = None
+val_interval = None
+filter_inter_by_user_or_item = True
+user_inter_num_interval = [0,inf)
+item_inter_num_interval = [0,inf)
+alias_of_user_id = None
+alias_of_item_id = None
+alias_of_entity_id = None
+alias_of_relation_id = None
+preload_weight = None
+normalize_field = None
+normalize_all = None
+ITEM_LIST_LENGTH_FIELD = item_length
+LIST_SUFFIX = _list
+MAX_ITEM_LIST_LENGTH = 50
+POSITION_FIELD = position_id
+HEAD_ENTITY_ID_FIELD = head_id
+TAIL_ENTITY_ID_FIELD = tail_id
+RELATION_ID_FIELD = relation_id
+ENTITY_ID_FIELD = entity_id
+benchmark_filename = None
+
+Other Hyper Parameters: 
+worker = 0
+wandb_project = recbole
+shuffle = True
+require_pow = False
+enable_amp = False
+enable_scaler = False
+transform = None
+numerical_features = []
+discretization = None
+kg_reverse_r = False
+entity_kg_num_interval = [0,inf)
+relation_kg_num_interval = [0,inf)
+MODEL_TYPE = ModelType.SEQUENTIAL
+api_name = gpt-3.5-turbo
+max_tokens = 1024
+api_batch = 50
+temperature = 0.2
+async_dispatch = False
+boots = 1
+ini_len = 1
+api_key = [REDACTED]
+api_base = [REDACTED]
+loss_type = CE
+selected_user_suffix = test
+recall_budget = 10
+has_gt = True
+fix_pos = 5
+gamma = 0.95
+n_layers = 2
+embedding_size = 64
+MODEL_INPUT_TYPE = InputType.POINTWISE
+eval_type = EvaluatorType.RANKING
+single_spec = True
+local_rank = 0
+device = cuda
+eval_neg_sample_args = {'distribution': 'uniform', 'sample_num': 'none'}
+
+
+[REDACTED_PATH] FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+[REDACTED_PATH] FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+24 Dec 20:33    INFO  ml-1m
+The number of users: 6041
+Average actions of users: 165.5975165562914
+The number of items: 3707
+Average actions of items: 269.88909875876953
+The number of inters: 1000209
+The sparsity of the dataset: 95.53358229599758%
+Remain Fields: ['user_id', 'item_id', 'timestamp']
+24 Dec 20:33    INFO  [Training]: train_batch_size = [4096] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+24 Dec 20:33    INFO  [Evaluation]: eval_batch_size = [100] eval_args: [{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'mode': 'full', 'group_by': 'user'}]
+24 Dec 20:33    INFO  Avg. t = 16.958996493121123
+{"event": "EFFECTIVE_CONFIG", "phase": "test-plus", "candidates": 10}
+24 Dec 20:33    INFO  Loading from @@BUNDLE@@/RPP/saved/pretrained-ml-1m.pth
+24 Dec 20:33    INFO  Rl_2(
+  (fake_fn): Linear(in_features=1, out_features=1, bias=True)
+)
+Trainable parameters: 2
+24 Dec 20:33    INFO  Has ground truth.
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 16273.08it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:33    INFO  Launch LlaMa
+24 Dec 20:36    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 3536.08it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 1, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.085, "ndcg@5": 0.3275, "ndcg@10": 0.366, "mrr@1": 0.085, "mrr@5": 0.241, "mrr@10": 0.2567, "hit@1": 0.085, "hit@5": 0.595, "hit@10": 0.715}, "requested_metrics": {"ndcg@1": 0.085, "ndcg@5": 0.32751933082774976, "ndcg@10": 0.36597125673793207, "mrr@5": 0.24100000000000002, "mrr@10": 0.2566785714285714, "hit@5": 0.595}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 50, "source": "@@BUNDLE@@/test-plus-round-01.jsonl"}
+24 Dec 20:36    INFO  test result: OrderedDict({'ndcg@1': 0.085, 'ndcg@5': 0.3275, 'ndcg@10': 0.366, 'mrr@1': 0.085, 'mrr@5': 0.241, 'mrr@10': 0.2567, 'hit@1': 0.085, 'hit@5': 0.595, 'hit@10': 0.715})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 14491.10it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:36    INFO  Launch LlaMa
+24 Dec 20:39    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 3331.43it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 2, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.06, "ndcg@5": 0.2227, "ndcg@10": 0.3403, "mrr@1": 0.06, "mrr@5": 0.1697, "mrr@10": 0.2207, "hit@1": 0.06, "hit@5": 0.385, "hit@10": 0.735}, "requested_metrics": {"ndcg@1": 0.06, "ndcg@5": 0.22273111812467117, "ndcg@10": 0.3403485991649356, "mrr@5": 0.16966666666666666, "mrr@10": 0.22074007936507936, "hit@5": 0.385}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 52, "source": "@@BUNDLE@@/test-plus-round-02.jsonl"}
+24 Dec 20:39    INFO  test result: OrderedDict({'ndcg@1': 0.06, 'ndcg@5': 0.2227, 'ndcg@10': 0.3403, 'mrr@1': 0.06, 'mrr@5': 0.1697, 'mrr@10': 0.2207, 'hit@1': 0.06, 'hit@5': 0.385, 'hit@10': 0.735})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 13504.31it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:39    INFO  Launch LlaMa
+24 Dec 20:42    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 3005.04it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 3, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.04, "ndcg@5": 0.1707, "ndcg@10": 0.2976, "mrr@1": 0.04, "mrr@5": 0.1229, "mrr@10": 0.1756, "hit@1": 0.04, "hit@5": 0.32, "hit@10": 0.71}, "requested_metrics": {"ndcg@1": 0.04, "ndcg@5": 0.1706871590253888, "ndcg@10": 0.29759286632345544, "mrr@5": 0.12291666666666666, "mrr@10": 0.1756388888888889, "hit@5": 0.32}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 58, "source": "@@BUNDLE@@/test-plus-round-03.jsonl"}
+24 Dec 20:42    INFO  test result: OrderedDict({'ndcg@1': 0.04, 'ndcg@5': 0.1707, 'ndcg@10': 0.2976, 'mrr@1': 0.04, 'mrr@5': 0.1229, 'mrr@10': 0.1756, 'hit@1': 0.04, 'hit@5': 0.32, 'hit@10': 0.71})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 12448.96it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:42    INFO  Launch LlaMa
+24 Dec 20:45    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2825.85it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 4, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.125, "ndcg@5": 0.3916, "ndcg@10": 0.4222, "mrr@1": 0.125, "mrr@5": 0.305, "mrr@10": 0.3175, "hit@1": 0.125, "hit@5": 0.655, "hit@10": 0.75}, "requested_metrics": {"ndcg@1": 0.125, "ndcg@5": 0.39163679729554624, "ndcg@10": 0.42221233626688137, "mrr@5": 0.305, "mrr@10": 0.3175357142857143, "hit@5": 0.655}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 53, "source": "@@BUNDLE@@/test-plus-round-04.jsonl"}
+24 Dec 20:45    INFO  test result: OrderedDict({'ndcg@1': 0.125, 'ndcg@5': 0.3916, 'ndcg@10': 0.4222, 'mrr@1': 0.125, 'mrr@5': 0.305, 'mrr@10': 0.3175, 'hit@1': 0.125, 'hit@5': 0.655, 'hit@10': 0.75})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 11525.19it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:45    INFO  Launch LlaMa
+24 Dec 20:48    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2587.73it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 5, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.15, "ndcg@5": 0.3536, "ndcg@10": 0.3924, "mrr@1": 0.15, "mrr@5": 0.2781, "mrr@10": 0.2941, "hit@1": 0.15, "hit@5": 0.59, "hit@10": 0.71}, "requested_metrics": {"ndcg@1": 0.15, "ndcg@5": 0.3536164863983874, "ndcg@10": 0.3923874193417276, "mrr@5": 0.27808333333333335, "mrr@10": 0.2940615079365079, "hit@5": 0.59}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 49, "source": "@@BUNDLE@@/test-plus-round-05.jsonl"}
+24 Dec 20:48    INFO  test result: OrderedDict({'ndcg@1': 0.15, 'ndcg@5': 0.3536, 'ndcg@10': 0.3924, 'mrr@1': 0.15, 'mrr@5': 0.2781, 'mrr@10': 0.2941, 'hit@1': 0.15, 'hit@5': 0.59, 'hit@10': 0.71})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 10682.59it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:48    INFO  Launch LlaMa
+24 Dec 20:51    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2421.70it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 6, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.185, "ndcg@5": 0.4201, "ndcg@10": 0.4549, "mrr@1": 0.185, "mrr@5": 0.3556, "mrr@10": 0.3695, "hit@1": 0.185, "hit@5": 0.61, "hit@10": 0.72}, "requested_metrics": {"ndcg@1": 0.185, "ndcg@5": 0.4200778311665844, "ndcg@10": 0.45489551080007784, "mrr@5": 0.3555833333333333, "mrr@10": 0.36952579365079363, "hit@5": 0.61}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 53, "source": "@@BUNDLE@@/test-plus-round-06.jsonl"}
+24 Dec 20:51    INFO  test result: OrderedDict({'ndcg@1': 0.185, 'ndcg@5': 0.4201, 'ndcg@10': 0.4549, 'mrr@1': 0.185, 'mrr@5': 0.3556, 'mrr@10': 0.3695, 'hit@1': 0.185, 'hit@5': 0.61, 'hit@10': 0.72})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 9610.15it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:51    INFO  Launch LlaMa
+24 Dec 20:54    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2295.66it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 7, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.53, "ndcg@5": 0.5586, "ndcg@10": 0.6026, "mrr@1": 0.53, "mrr@5": 0.5499, "mrr@10": 0.5673, "hit@1": 0.53, "hit@5": 0.585, "hit@10": 0.725}, "requested_metrics": {"ndcg@1": 0.53, "ndcg@5": 0.5586405059341416, "ndcg@10": 0.602607614287921, "mrr@5": 0.5499166666666667, "mrr@10": 0.5673134920634921, "hit@5": 0.585}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 45, "source": "@@BUNDLE@@/test-plus-round-07.jsonl"}
+24 Dec 20:54    INFO  test result: OrderedDict({'ndcg@1': 0.53, 'ndcg@5': 0.5586, 'ndcg@10': 0.6026, 'mrr@1': 0.53, 'mrr@5': 0.5499, 'mrr@10': 0.5673, 'hit@1': 0.53, 'hit@5': 0.585, 'hit@10': 0.725})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 9330.63it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:54    INFO  Launch LlaMa
+24 Dec 20:57    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2196.11it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 8, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.075, "ndcg@5": 0.1842, "ndcg@10": 0.304, "mrr@1": 0.075, "mrr@5": 0.1467, "mrr@10": 0.1962, "hit@1": 0.075, "hit@5": 0.3, "hit@10": 0.67}, "requested_metrics": {"ndcg@1": 0.075, "ndcg@5": 0.18418842837856927, "ndcg@10": 0.30402803825371005, "mrr@5": 0.14675000000000002, "mrr@10": 0.1961924603174603, "hit@5": 0.3}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 44, "source": "@@BUNDLE@@/test-plus-round-08.jsonl"}
+24 Dec 20:57    INFO  test result: OrderedDict({'ndcg@1': 0.075, 'ndcg@5': 0.1842, 'ndcg@10': 0.304, 'mrr@1': 0.075, 'mrr@5': 0.1467, 'mrr@10': 0.1962, 'hit@1': 0.075, 'hit@5': 0.3, 'hit@10': 0.67})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 8801.21it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 20:57    INFO  Launch LlaMa
+24 Dec 21:00    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 2067.54it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 9, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.075, "ndcg@5": 0.2867, "ndcg@10": 0.3371, "mrr@1": 0.075, "mrr@5": 0.2077, "mrr@10": 0.2296, "hit@1": 0.075, "hit@5": 0.535, "hit@10": 0.685}, "requested_metrics": {"ndcg@1": 0.075, "ndcg@5": 0.2867333304146691, "ndcg@10": 0.33713923819548847, "mrr@5": 0.20766666666666667, "mrr@10": 0.22958928571428572, "hit@5": 0.535}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 44, "source": "@@BUNDLE@@/test-plus-round-09.jsonl"}
+24 Dec 21:00    INFO  test result: OrderedDict({'ndcg@1': 0.075, 'ndcg@5': 0.2867, 'ndcg@10': 0.3371, 'mrr@1': 0.075, 'mrr@5': 0.2077, 'mrr@10': 0.2296, 'hit@1': 0.075, 'hit@5': 0.535, 'hit@10': 0.685})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 8340.98it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 21:00    INFO  Launch LlaMa
+24 Dec 21:03    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+ 99%|█████████▉| 198/200 [00:00<00:00, 1977.70it/s]
+100%|██████████| 200/200 [00:00<00:00, 1971.58it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 10, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.06, "ndcg@5": 0.2734, "ndcg@10": 0.3412, "mrr@1": 0.06, "mrr@5": 0.1948, "mrr@10": 0.2247, "hit@1": 0.06, "hit@5": 0.52, "hit@10": 0.72}, "requested_metrics": {"ndcg@1": 0.06, "ndcg@5": 0.27335065950860793, "ndcg@10": 0.34124356339975603, "mrr@5": 0.19475, "mrr@10": 0.22468650793650796, "hit@5": 0.52}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 53, "source": "@@BUNDLE@@/test-plus-round-10.jsonl"}
+24 Dec 21:03    INFO  test result: OrderedDict({'ndcg@1': 0.06, 'ndcg@5': 0.2734, 'ndcg@10': 0.3412, 'mrr@1': 0.06, 'mrr@5': 0.1948, 'mrr@10': 0.2247, 'hit@1': 0.06, 'hit@5': 0.52, 'hit@10': 0.72})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 7772.34it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 21:03    INFO  Launch LlaMa
+24 Dec 21:05    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+ 92%|█████████▏| 183/200 [00:00<00:00, 1821.55it/s]
+100%|██████████| 200/200 [00:00<00:00, 1810.88it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 11, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.05, "ndcg@5": 0.2137, "ndcg@10": 0.3356, "mrr@1": 0.05, "mrr@5": 0.1554, "mrr@10": 0.2099, "hit@1": 0.05, "hit@5": 0.395, "hit@10": 0.75}, "requested_metrics": {"ndcg@1": 0.05, "ndcg@5": 0.21367030869694756, "ndcg@10": 0.3355696944762921, "mrr@5": 0.15541666666666665, "mrr@10": 0.20990873015873018, "hit@5": 0.395}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 41, "source": "@@BUNDLE@@/test-plus-round-11.jsonl"}
+24 Dec 21:05    INFO  test result: OrderedDict({'ndcg@1': 0.05, 'ndcg@5': 0.2137, 'ndcg@10': 0.3356, 'mrr@1': 0.05, 'mrr@5': 0.1554, 'mrr@10': 0.2099, 'hit@1': 0.05, 'hit@5': 0.395, 'hit@10': 0.75})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 7485.02it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 21:05    INFO  Launch LlaMa
+24 Dec 21:08    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+ 90%|████████▉ | 179/200 [00:00<00:00, 1784.90it/s]
+100%|██████████| 200/200 [00:00<00:00, 1773.49it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 12, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.485, "ndcg@5": 0.616, "ndcg@10": 0.6359, "mrr@1": 0.485, "mrr@5": 0.5867, "mrr@10": 0.5943, "hit@1": 0.485, "hit@5": 0.7, "hit@10": 0.765}, "requested_metrics": {"ndcg@1": 0.485, "ndcg@5": 0.6159901843400448, "ndcg@10": 0.6359119306869444, "mrr@5": 0.5866666666666667, "mrr@10": 0.5942559523809524, "hit@5": 0.7}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 45, "source": "@@BUNDLE@@/test-plus-round-12.jsonl"}
+24 Dec 21:08    INFO  test result: OrderedDict({'ndcg@1': 0.485, 'ndcg@5': 0.616, 'ndcg@10': 0.6359, 'mrr@1': 0.485, 'mrr@5': 0.5867, 'mrr@10': 0.5943, 'hit@1': 0.485, 'hit@5': 0.7, 'hit@10': 0.765})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 7225.14it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 21:08    INFO  Launch LlaMa
+24 Dec 21:11    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+ 84%|████████▍ | 169/200 [00:00<00:00, 1681.52it/s]
+100%|██████████| 200/200 [00:00<00:00, 1676.89it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 13, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.02, "ndcg@5": 0.1024, "ndcg@10": 0.2657, "mrr@1": 0.02, "mrr@5": 0.0726, "mrr@10": 0.138, "hit@1": 0.02, "hit@5": 0.195, "hit@10": 0.71}, "requested_metrics": {"ndcg@1": 0.02, "ndcg@5": 0.10239598117129595, "ndcg@10": 0.26568082609987365, "mrr@5": 0.07258333333333333, "mrr@10": 0.137984126984127, "hit@5": 0.195}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 39, "source": "@@BUNDLE@@/test-plus-round-13.jsonl"}
+24 Dec 21:11    INFO  test result: OrderedDict({'ndcg@1': 0.02, 'ndcg@5': 0.1024, 'ndcg@10': 0.2657, 'mrr@1': 0.02, 'mrr@5': 0.0726, 'mrr@10': 0.138, 'hit@1': 0.02, 'hit@5': 0.195, 'hit@10': 0.71})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 6712.50it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 21:11    INFO  Launch LlaMa
+24 Dec 21:14    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+ 82%|████████▏ | 164/200 [00:00<00:00, 1629.71it/s]
+100%|██████████| 200/200 [00:00<00:00, 1626.05it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 14, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.52, "ndcg@5": 0.5511, "ndcg@10": 0.5788, "mrr@1": 0.52, "mrr@5": 0.5429, "mrr@10": 0.5535, "hit@1": 0.52, "hit@5": 0.575, "hit@10": 0.665}, "requested_metrics": {"ndcg@1": 0.52, "ndcg@5": 0.5510812753975106, "ndcg@10": 0.5787796306070946, "mrr@5": 0.5429166666666666, "mrr@10": 0.553531746031746, "hit@5": 0.575}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 54, "source": "@@BUNDLE@@/test-plus-round-14.jsonl"}
+24 Dec 21:14    INFO  test result: OrderedDict({'ndcg@1': 0.52, 'ndcg@5': 0.5511, 'ndcg@10': 0.5788, 'mrr@1': 0.52, 'mrr@5': 0.5429, 'mrr@10': 0.5535, 'hit@1': 0.52, 'hit@5': 0.575, 'hit@10': 0.665})
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+100%|██████████| 200/200 [00:00<00:00, 6400.54it/s]
+[REDACTED_PATH] FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: [REDACTED_URL]
+  warnings.warn(
+24 Dec 21:14    INFO  Launch LlaMa
+24 Dec 21:17    INFO  Received llama Responses
+200
+
+  0%|          | 0/200 [00:00<?, ?it/s]
+ 78%|███████▊  | 156/200 [00:00<00:00, 1558.17it/s]
+100%|██████████| 200/200 [00:00<00:00, 1550.06it/s]
+{"event": "ACTOR_TEST-PLUS_ROUND", "round": 15, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.065, "ndcg@5": 0.1554, "ndcg@10": 0.3161, "mrr@1": 0.065, "mrr@5": 0.1247, "mrr@10": 0.1912, "hit@1": 0.065, "hit@5": 0.25, "hit@10": 0.745}, "requested_metrics": {"ndcg@1": 0.065, "ndcg@5": 0.1554383647551757, "ndcg@10": 0.316098496856211, "mrr@5": 0.12466666666666666, "mrr@10": 0.19120833333333334, "hit@5": 0.25}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 51, "source": "@@BUNDLE@@/test-plus-round-15.jsonl"}
+24 Dec 21:17    INFO  test result: OrderedDict({'ndcg@1': 0.065, 'ndcg@5': 0.1554, 'ndcg@10': 0.3161, 'mrr@1': 0.065, 'mrr@5': 0.1247, 'mrr@10': 0.1912, 'hit@1': 0.065, 'hit@5': 0.25, 'hit@10': 0.745})
+{"event": "METHOD_COMPLETE", "method": "RPP+", "selected": {"round": 12, "users": 200, "candidates": 10, "metrics": {"ndcg@1": 0.485, "ndcg@5": 0.616, "ndcg@10": 0.6359, "mrr@1": 0.485, "mrr@5": 0.5867, "mrr@10": 0.5943, "hit@1": 0.485, "hit@5": 0.7, "hit@10": 0.765}, "requested_metrics": {"ndcg@1": 0.485, "ndcg@5": 0.6159901843400448, "ndcg@10": 0.6359119306869444, "mrr@5": 0.5866666666666667, "mrr@10": 0.5942559523809524, "hit@5": 0.7}, "history_mismatch_users": 0, "independent_metrics_check": true, "fully_parsed_users": 45, "source": "@@BUNDLE@@/test-plus-round-12.jsonl"}}

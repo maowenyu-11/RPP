@@ -1,0 +1,545 @@
+{
+  "runs": [
+    {
+      "id": "M-RPP",
+      "dataset": "M",
+      "method": "RPP",
+      "code": "code/M-RPP",
+      "dataset_assets": "dataset/M",
+      "weight_assets": "saved/M",
+      "raw_logs": [
+        {
+          "file": "logs/M-RPP/test-round-01.jsonl",
+          "round": 1
+        },
+        {
+          "file": "logs/M-RPP/test-round-02.jsonl",
+          "round": 2
+        },
+        {
+          "file": "logs/M-RPP/test-round-03.jsonl",
+          "round": 3
+        },
+        {
+          "file": "logs/M-RPP/test-round-04.jsonl",
+          "round": 4
+        },
+        {
+          "file": "logs/M-RPP/test-round-05.jsonl",
+          "round": 5
+        },
+        {
+          "file": "logs/M-RPP/test-round-06.jsonl",
+          "round": 6
+        },
+        {
+          "file": "logs/M-RPP/test-round-07.jsonl",
+          "round": 7
+        },
+        {
+          "file": "logs/M-RPP/test-round-08.jsonl",
+          "round": 8
+        },
+        {
+          "file": "logs/M-RPP/test-round-09.jsonl",
+          "round": 9
+        },
+        {
+          "file": "logs/M-RPP/test-round-10.jsonl",
+          "round": 10
+        },
+        {
+          "file": "logs/M-RPP/test-round-11.jsonl",
+          "round": 11
+        },
+        {
+          "file": "logs/M-RPP/test-round-12.jsonl",
+          "round": 12
+        },
+        {
+          "file": "logs/M-RPP/test-round-13.jsonl",
+          "round": 13
+        },
+        {
+          "file": "logs/M-RPP/test-round-14.jsonl",
+          "round": 14
+        },
+        {
+          "file": "logs/M-RPP/test-round-15.jsonl",
+          "round": 15
+        }
+      ]
+    },
+    {
+      "id": "G-RPP",
+      "dataset": "G",
+      "method": "RPP",
+      "code": "code/G-RPP",
+      "dataset_assets": "dataset/G",
+      "weight_assets": "saved/G",
+      "raw_logs": [
+        {
+          "file": "logs/G-RPP/test-round-01.jsonl",
+          "round": 1
+        },
+        {
+          "file": "logs/G-RPP/test-round-02.jsonl",
+          "round": 2
+        },
+        {
+          "file": "logs/G-RPP/test-round-03.jsonl",
+          "round": 3
+        },
+        {
+          "file": "logs/G-RPP/test-round-04.jsonl",
+          "round": 4
+        },
+        {
+          "file": "logs/G-RPP/test-round-05.jsonl",
+          "round": 5
+        },
+        {
+          "file": "logs/G-RPP/test-round-06.jsonl",
+          "round": 6
+        },
+        {
+          "file": "logs/G-RPP/test-round-07.jsonl",
+          "round": 7
+        },
+        {
+          "file": "logs/G-RPP/test-round-08.jsonl",
+          "round": 8
+        },
+        {
+          "file": "logs/G-RPP/test-round-09.jsonl",
+          "round": 9
+        },
+        {
+          "file": "logs/G-RPP/test-round-10.jsonl",
+          "round": 10
+        },
+        {
+          "file": "logs/G-RPP/test-round-11.jsonl",
+          "round": 11
+        },
+        {
+          "file": "logs/G-RPP/test-round-12.jsonl",
+          "round": 12
+        },
+        {
+          "file": "logs/G-RPP/test-round-13.jsonl",
+          "round": 13
+        },
+        {
+          "file": "logs/G-RPP/test-round-14.jsonl",
+          "round": 14
+        },
+        {
+          "file": "logs/G-RPP/test-round-15.jsonl",
+          "round": 15
+        }
+      ]
+    },
+    {
+      "id": "M-RPPplus",
+      "dataset": "M",
+      "method": "RPP+",
+      "code": "code/M-RPPplus",
+      "dataset_assets": "dataset/M",
+      "weight_assets": "saved/M",
+      "raw_logs": [
+        {
+          "file": "logs/M-RPPplus/test-plus-round-01.jsonl",
+          "round": 1
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-02.jsonl",
+          "round": 2
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-03.jsonl",
+          "round": 3
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-04.jsonl",
+          "round": 4
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-05.jsonl",
+          "round": 5
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-06.jsonl",
+          "round": 6
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-07.jsonl",
+          "round": 7
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-08.jsonl",
+          "round": 8
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-09.jsonl",
+          "round": 9
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-10.jsonl",
+          "round": 10
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-11.jsonl",
+          "round": 11
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-12.jsonl",
+          "round": 12
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-13.jsonl",
+          "round": 13
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-14.jsonl",
+          "round": 14
+        },
+        {
+          "file": "logs/M-RPPplus/test-plus-round-15.jsonl",
+          "round": 15
+        }
+      ]
+    },
+    {
+      "id": "G-RPPplus",
+      "dataset": "G",
+      "method": "RPP+",
+      "code": "code/G-RPPplus",
+      "dataset_assets": "dataset/G",
+      "weight_assets": "saved/G",
+      "raw_logs": [
+        {
+          "file": "logs/G-RPPplus/test-plus-round-01.jsonl",
+          "round": 1
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-02.jsonl",
+          "round": 2
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-03.jsonl",
+          "round": 3
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-04.jsonl",
+          "round": 4
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-05.jsonl",
+          "round": 5
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-06.jsonl",
+          "round": 6
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-07.jsonl",
+          "round": 7
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-08.jsonl",
+          "round": 8
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-09.jsonl",
+          "round": 9
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-10.jsonl",
+          "round": 10
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-11.jsonl",
+          "round": 11
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-12.jsonl",
+          "round": 12
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-13.jsonl",
+          "round": 13
+        },
+        {
+          "file": "logs/G-RPPplus/test-plus-round-14.jsonl",
+          "round": 14
+        }
+      ]
+    },
+    {
+      "id": "L-RPP",
+      "dataset": "L",
+      "method": "RPP",
+      "code": "code/L-RPP",
+      "dataset_assets": "dataset/L",
+      "weight_assets": "saved/L",
+      "raw_logs": [
+        {
+          "file": "logs/L-RPP/test-round-01.jsonl",
+          "round": 1
+        },
+        {
+          "file": "logs/L-RPP/test-round-02.jsonl",
+          "round": 2
+        },
+        {
+          "file": "logs/L-RPP/test-round-03.jsonl",
+          "round": 3
+        },
+        {
+          "file": "logs/L-RPP/test-round-04.jsonl",
+          "round": 4
+        },
+        {
+          "file": "logs/L-RPP/test-round-05.jsonl",
+          "round": 5
+        },
+        {
+          "file": "logs/L-RPP/test-round-06.jsonl",
+          "round": 6
+        },
+        {
+          "file": "logs/L-RPP/test-round-07.jsonl",
+          "round": 7
+        },
+        {
+          "file": "logs/L-RPP/test-round-08.jsonl",
+          "round": 8
+        },
+        {
+          "file": "logs/L-RPP/test-round-09.jsonl",
+          "round": 9
+        },
+        {
+          "file": "logs/L-RPP/test-round-10.jsonl",
+          "round": 10
+        },
+        {
+          "file": "logs/L-RPP/test-round-11.jsonl",
+          "round": 11
+        },
+        {
+          "file": "logs/L-RPP/test-round-12.jsonl",
+          "round": 12
+        },
+        {
+          "file": "logs/L-RPP/test-round-13.jsonl",
+          "round": 13
+        },
+        {
+          "file": "logs/L-RPP/test-round-14.jsonl",
+          "round": 14
+        },
+        {
+          "file": "logs/L-RPP/test-round-15.jsonl",
+          "round": 15
+        }
+      ]
+    },
+    {
+      "id": "L-RPPplus",
+      "dataset": "L",
+      "method": "RPP+",
+      "code": "code/L-RPPplus",
+      "dataset_assets": "dataset/L",
+      "weight_assets": "saved/L",
+      "raw_logs": [
+        {
+          "file": "logs/L-RPPplus/test-plus-round-01.jsonl",
+          "round": 1
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-02.jsonl",
+          "round": 2
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-03.jsonl",
+          "round": 3
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-04.jsonl",
+          "round": 4
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-05.jsonl",
+          "round": 5
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-06.jsonl",
+          "round": 6
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-07.jsonl",
+          "round": 7
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-08.jsonl",
+          "round": 8
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-09.jsonl",
+          "round": 9
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-10.jsonl",
+          "round": 10
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-11.jsonl",
+          "round": 11
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-12.jsonl",
+          "round": 12
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-13.jsonl",
+          "round": 13
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-14.jsonl",
+          "round": 14
+        },
+        {
+          "file": "logs/L-RPPplus/test-plus-round-15.jsonl",
+          "round": 15
+        }
+      ]
+    }
+  ],
+  "dataset_files": {
+    "dataset/G/Games/Games.inter": "dataset/G/Games/Games.inter",
+    "dataset/G/Games/Games.item": "dataset/G/Games/Games.item",
+    "dataset/G/Games/Games.rabmbepobpgrsa_3": "dataset/G/Games/Games.rabmbepobpgrsa_3",
+    "dataset/G/Games/Games.test": "dataset/G/Games/Games.test",
+    "dataset/G/Games/Games.test.inter": "dataset/G/Games/Games.test.inter",
+    "dataset/G/Games/Games.train": "dataset/G/Games/Games.train",
+    "dataset/G/Games/Games.train.inter": "dataset/G/Games/Games.inter",
+    "dataset/G/Games/Games.valid.inter": "dataset/G/Games/Games.valid.inter",
+    "dataset/L/lastfm/lastfm.inter": "dataset/L/lastfm/lastfm.inter",
+    "dataset/L/lastfm/lastfm.item": "dataset/L/lastfm/lastfm.item",
+    "dataset/L/lastfm/lastfm.test": "dataset/L/lastfm/lastfm.test",
+    "dataset/L/lastfm/lastfm.train": "dataset/L/lastfm/lastfm.train",
+    "dataset/M/ml-1m/ml-1m.inter": "dataset/M/ml-1m/ml-1m.inter",
+    "dataset/M/ml-1m/ml-1m.item": "dataset/M/ml-1m/ml-1m.item",
+    "dataset/M/ml-1m/ml-1m.rabmbepobpgrsa_3": "dataset/M/ml-1m/ml-1m.rabmbepobpgrsa_3",
+    "dataset/M/ml-1m/ml-1m.test": "dataset/M/ml-1m/ml-1m.test",
+    "dataset/M/ml-1m/ml-1m.train": "dataset/M/ml-1m/ml-1m.train"
+  },
+  "external_backbones": {
+    "G": {
+      "filename": "pretrained-Games.pth"
+    },
+    "L": {
+      "filename": "pretrained-lastfm.pth"
+    },
+    "M": {
+      "filename": "pretrained-ml-1m.pth"
+    }
+  },
+  "code_files": {
+    "code/G-RPP/RPP/evaluate.py": "code/common/RPP/evaluate.py",
+    "code/G-RPP/RPP/model/__init__.py": "code/common/RPP/model/__init__.py",
+    "code/G-RPP/RPP/model/backbone.py": "code/common/RPP/model/backbone.py",
+    "code/G-RPP/RPP/model/rl_2.py": "code/common/RPP/model/rl_2.py",
+    "code/G-RPP/RPP/openai_api.yaml": "code/common/RPP/openai_api.yaml",
+    "code/G-RPP/RPP/props/Games.yaml": "code/common/RPP/props/Games.yaml",
+    "code/G-RPP/RPP/props/Rank.yaml": "code/common/RPP/props/Rank.yaml",
+    "code/G-RPP/RPP/props/lightGCN.yaml": "code/common/RPP/props/lightGCN.yaml",
+    "code/G-RPP/RPP/props/overall.yaml": "code/common/RPP/props/overall.yaml",
+    "code/G-RPP/RPP/train.py": "code/common/RPP/train.py",
+    "code/G-RPP/RPP/trainer_te.py": "code/common/RPP/trainer_te.py",
+    "code/G-RPP/RPP/utils.py": "code/common/RPP/utils.py",
+    "code/G-RPP/SUITE.json": "code/common/SUITE.json",
+    "code/G-RPP/refine_actions.py": "code/common/refine_actions.py",
+    "code/G-RPP/run_source_train_eval.py": "code/common/run_source_train_eval.py",
+    "code/G-RPPplus/RPP/evaluate.py": "code/common/RPP/evaluate.py",
+    "code/G-RPPplus/RPP/model/__init__.py": "code/common/RPP/model/__init__.py",
+    "code/G-RPPplus/RPP/model/backbone.py": "code/common/RPP/model/backbone.py",
+    "code/G-RPPplus/RPP/model/rl_2.py": "code/common/RPP/model/rl_2.py",
+    "code/G-RPPplus/RPP/openai_api.yaml": "code/common/RPP/openai_api.yaml",
+    "code/G-RPPplus/RPP/props/Games.yaml": "code/common/RPP/props/Games.yaml",
+    "code/G-RPPplus/RPP/props/Rank.yaml": "code/common/RPP/props/Rank.yaml",
+    "code/G-RPPplus/RPP/props/lightGCN.yaml": "code/common/RPP/props/lightGCN.yaml",
+    "code/G-RPPplus/RPP/props/overall.yaml": "code/common/RPP/props/overall.yaml",
+    "code/G-RPPplus/RPP/train.py": "code/common/RPP/train.py",
+    "code/G-RPPplus/RPP/trainer_te.py": "code/common/RPP/trainer_te.py",
+    "code/G-RPPplus/RPP/utils.py": "code/common/RPP/utils.py",
+    "code/G-RPPplus/SUITE.json": "code/variants/G-RPPplus/SUITE.json",
+    "code/G-RPPplus/cached-proposals.jsonl": "code/common/cached-proposals.jsonl",
+    "code/G-RPPplus/refine_actions.py": "code/variants/G-RPPplus/refine_actions.py",
+    "code/G-RPPplus/run_source_train_eval.py": "code/variants/G-RPPplus/run_source_train_eval.py",
+    "code/L-RPP/RPP/evaluate.py": "code/common/RPP/evaluate.py",
+    "code/L-RPP/RPP/model/__init__.py": "code/common/RPP/model/__init__.py",
+    "code/L-RPP/RPP/model/backbone.py": "code/common/RPP/model/backbone.py",
+    "code/L-RPP/RPP/model/rl_2.py": "code/common/RPP/model/rl_2.py",
+    "code/L-RPP/RPP/openai_api.yaml": "code/common/RPP/openai_api.yaml",
+    "code/L-RPP/RPP/props/Rank.yaml": "code/common/RPP/props/Rank.yaml",
+    "code/L-RPP/RPP/props/lastfm.yaml": "code/common/RPP/props/lastfm.yaml",
+    "code/L-RPP/RPP/props/lightGCN.yaml": "code/common/RPP/props/lightGCN.yaml",
+    "code/L-RPP/RPP/props/overall.yaml": "code/common/RPP/props/overall.yaml",
+    "code/L-RPP/RPP/train.py": "code/common/RPP/train.py",
+    "code/L-RPP/RPP/trainer_te.py": "code/variants/L-RPP/RPP/trainer_te.py",
+    "code/L-RPP/RPP/utils.py": "code/common/RPP/utils.py",
+    "code/L-RPP/SUITE.json": "code/variants/L-RPP/SUITE.json",
+    "code/L-RPP/refine_actions.py": "code/common/refine_actions.py",
+    "code/L-RPP/run_source_train_eval.py": "code/variants/L-RPP/run_source_train_eval.py",
+    "code/L-RPPplus/RPP/evaluate.py": "code/common/RPP/evaluate.py",
+    "code/L-RPPplus/RPP/model/__init__.py": "code/common/RPP/model/__init__.py",
+    "code/L-RPPplus/RPP/model/backbone.py": "code/common/RPP/model/backbone.py",
+    "code/L-RPPplus/RPP/model/rl_2.py": "code/common/RPP/model/rl_2.py",
+    "code/L-RPPplus/RPP/openai_api.yaml": "code/common/RPP/openai_api.yaml",
+    "code/L-RPPplus/RPP/props/Rank.yaml": "code/common/RPP/props/Rank.yaml",
+    "code/L-RPPplus/RPP/props/lastfm.yaml": "code/common/RPP/props/lastfm.yaml",
+    "code/L-RPPplus/RPP/props/lightGCN.yaml": "code/common/RPP/props/lightGCN.yaml",
+    "code/L-RPPplus/RPP/props/overall.yaml": "code/common/RPP/props/overall.yaml",
+    "code/L-RPPplus/RPP/train.py": "code/variants/L-RPPplus/RPP/train.py",
+    "code/L-RPPplus/RPP/trainer_te.py": "code/variants/L-RPP/RPP/trainer_te.py",
+    "code/L-RPPplus/RPP/utils.py": "code/common/RPP/utils.py",
+    "code/L-RPPplus/SUITE.json": "code/variants/L-RPPplus/SUITE.json",
+    "code/L-RPPplus/refine_actions.py": "code/common/refine_actions.py",
+    "code/L-RPPplus/run_source_train_eval.py": "code/variants/L-RPP/run_source_train_eval.py",
+    "code/M-RPP/RPP/evaluate.py": "code/common/RPP/evaluate.py",
+    "code/M-RPP/RPP/model/__init__.py": "code/common/RPP/model/__init__.py",
+    "code/M-RPP/RPP/model/backbone.py": "code/common/RPP/model/backbone.py",
+    "code/M-RPP/RPP/model/rl_2.py": "code/common/RPP/model/rl_2.py",
+    "code/M-RPP/RPP/openai_api.yaml": "code/common/RPP/openai_api.yaml",
+    "code/M-RPP/RPP/props/Rank.yaml": "code/common/RPP/props/Rank.yaml",
+    "code/M-RPP/RPP/props/lightGCN.yaml": "code/common/RPP/props/lightGCN.yaml",
+    "code/M-RPP/RPP/props/ml-1m.yaml": "code/common/RPP/props/lastfm.yaml",
+    "code/M-RPP/RPP/props/overall.yaml": "code/common/RPP/props/overall.yaml",
+    "code/M-RPP/RPP/train.py": "code/common/RPP/train.py",
+    "code/M-RPP/RPP/trainer_te.py": "code/common/RPP/trainer_te.py",
+    "code/M-RPP/RPP/utils.py": "code/common/RPP/utils.py",
+    "code/M-RPP/SUITE.json": "code/variants/M-RPP/SUITE.json",
+    "code/M-RPP/refine_actions.py": "code/common/refine_actions.py",
+    "code/M-RPP/run_source_train_eval.py": "code/common/run_source_train_eval.py",
+    "code/M-RPPplus/RPP/evaluate.py": "code/common/RPP/evaluate.py",
+    "code/M-RPPplus/RPP/model/__init__.py": "code/common/RPP/model/__init__.py",
+    "code/M-RPPplus/RPP/model/backbone.py": "code/common/RPP/model/backbone.py",
+    "code/M-RPPplus/RPP/model/rl_2.py": "code/common/RPP/model/rl_2.py",
+    "code/M-RPPplus/RPP/openai_api.yaml": "code/common/RPP/openai_api.yaml",
+    "code/M-RPPplus/RPP/props/Rank.yaml": "code/common/RPP/props/Rank.yaml",
+    "code/M-RPPplus/RPP/props/lightGCN.yaml": "code/common/RPP/props/lightGCN.yaml",
+    "code/M-RPPplus/RPP/props/ml-1m.yaml": "code/common/RPP/props/lastfm.yaml",
+    "code/M-RPPplus/RPP/props/overall.yaml": "code/common/RPP/props/overall.yaml",
+    "code/M-RPPplus/RPP/train.py": "code/common/RPP/train.py",
+    "code/M-RPPplus/RPP/trainer_te.py": "code/common/RPP/trainer_te.py",
+    "code/M-RPPplus/RPP/utils.py": "code/common/RPP/utils.py",
+    "code/M-RPPplus/SUITE.json": "code/variants/M-RPPplus/SUITE.json",
+    "code/M-RPPplus/cached-proposals.jsonl": "code/variants/M-RPPplus/cached-proposals.jsonl",
+    "code/M-RPPplus/refine_actions.py": "code/variants/G-RPPplus/refine_actions.py",
+    "code/M-RPPplus/run_source_train_eval.py": "code/variants/G-RPPplus/run_source_train_eval.py"
+  },
+  "release_class": "RPP/RPP+ evaluation code and records"
+}

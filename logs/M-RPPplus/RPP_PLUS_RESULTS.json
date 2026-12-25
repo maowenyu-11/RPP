@@ -1,0 +1,498 @@
+{
+  "method": "RPP+",
+  "dataset_label": "M",
+  "seed": 2020,
+  "candidates": 10,
+  "completed_at": "2026-12-24T15:37:43.190431+00:00",
+  "test_rounds": 15,
+  "test_users": 200,
+  "actor_action_counts": [
+    3,
+    5,
+    7,
+    5
+  ],
+  "actor_checkpoints_reloaded_strictly": true,
+  "actor_parameters_unchanged_during_test": true,
+  "llama_parameters_unchanged": true,
+  "llama_parameter_sha256": "d1f94fdff6e34cd0e35ac6e032473fd0bd2e0b94b38bb10c6a1417ffec59de28",
+  "primary_selection": "highest test NDCG@10; earliest tie; same-round six metrics",
+  "selection_uses_test_scores": true,
+  "selected": {
+    "round": 7,
+    "users": 200,
+    "candidates": 10,
+    "metrics": {
+      "ndcg@1": 0.78,
+      "ndcg@5": 0.8196,
+      "ndcg@10": 0.8385,
+      "mrr@1": 0.78,
+      "mrr@5": 0.8065,
+      "mrr@10": 0.8139,
+      "hit@1": 0.78,
+      "hit@5": 0.86,
+      "hit@10": 0.92
+    },
+    "requested_metrics": {
+      "ndcg@1": 0.78,
+      "ndcg@5": 0.8196238311454451,
+      "ndcg@10": 0.8384535961481717,
+      "mrr@5": 0.8065000000000001,
+      "mrr@10": 0.8139285714285713,
+      "hit@5": 0.86
+    },
+    "history_mismatch_users": 0,
+    "independent_metrics_check": true,
+    "fully_parsed_users": 35,
+    "source": "@@BUNDLE@@/test-plus-round-07.jsonl"
+  },
+  "all_rounds": [
+    {
+      "round": 1,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.05,
+        "ndcg@5": 0.3541,
+        "ndcg@10": 0.3873,
+        "mrr@1": 0.05,
+        "mrr@5": 0.2471,
+        "mrr@10": 0.2603,
+        "hit@1": 0.05,
+        "hit@5": 0.685,
+        "hit@10": 0.79
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.05,
+        "ndcg@5": 0.35414647482800876,
+        "ndcg@10": 0.38732568362747616,
+        "mrr@5": 0.24708333333333332,
+        "mrr@10": 0.26030158730158726,
+        "hit@5": 0.685
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 30,
+      "source": "@@BUNDLE@@/test-plus-round-01.jsonl"
+    },
+    {
+      "round": 2,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.035,
+        "ndcg@5": 0.2125,
+        "ndcg@10": 0.3693,
+        "mrr@1": 0.035,
+        "mrr@5": 0.1462,
+        "mrr@10": 0.2155,
+        "hit@1": 0.035,
+        "hit@5": 0.42,
+        "hit@10": 0.88
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.035,
+        "ndcg@5": 0.21249392123043256,
+        "ndcg@10": 0.3692794008472401,
+        "mrr@5": 0.14616666666666667,
+        "mrr@10": 0.21552579365079363,
+        "hit@5": 0.42
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 40,
+      "source": "@@BUNDLE@@/test-plus-round-02.jsonl"
+    },
+    {
+      "round": 3,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.05,
+        "ndcg@5": 0.1839,
+        "ndcg@10": 0.3621,
+        "mrr@1": 0.05,
+        "mrr@5": 0.1382,
+        "mrr@10": 0.2136,
+        "hit@1": 0.05,
+        "hit@5": 0.325,
+        "hit@10": 0.865
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.05,
+        "ndcg@5": 0.18393072397296625,
+        "ndcg@10": 0.36207686947973855,
+        "mrr@5": 0.13816666666666666,
+        "mrr@10": 0.213640873015873,
+        "hit@5": 0.325
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 34,
+      "source": "@@BUNDLE@@/test-plus-round-03.jsonl"
+    },
+    {
+      "round": 4,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.085,
+        "ndcg@5": 0.3824,
+        "ndcg@10": 0.4101,
+        "mrr@1": 0.085,
+        "mrr@5": 0.2846,
+        "mrr@10": 0.2961,
+        "hit@1": 0.085,
+        "hit@5": 0.68,
+        "hit@10": 0.765
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.085,
+        "ndcg@5": 0.38236512559597224,
+        "ndcg@10": 0.41008481516472367,
+        "mrr@5": 0.2845833333333333,
+        "mrr@10": 0.29614484126984125,
+        "hit@5": 0.68
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 33,
+      "source": "@@BUNDLE@@/test-plus-round-04.jsonl"
+    },
+    {
+      "round": 5,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.085,
+        "ndcg@5": 0.3449,
+        "ndcg@10": 0.3811,
+        "mrr@1": 0.085,
+        "mrr@5": 0.2502,
+        "mrr@10": 0.2645,
+        "hit@1": 0.085,
+        "hit@5": 0.64,
+        "hit@10": 0.755
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.085,
+        "ndcg@5": 0.3449394486545166,
+        "ndcg@10": 0.38111099655877917,
+        "mrr@5": 0.25016666666666665,
+        "mrr@10": 0.26448809523809524,
+        "hit@5": 0.64
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 37,
+      "source": "@@BUNDLE@@/test-plus-round-05.jsonl"
+    },
+    {
+      "round": 6,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.12,
+        "ndcg@5": 0.4077,
+        "ndcg@10": 0.4371,
+        "mrr@1": 0.12,
+        "mrr@5": 0.3258,
+        "mrr@10": 0.3381,
+        "hit@1": 0.12,
+        "hit@5": 0.65,
+        "hit@10": 0.74
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.12,
+        "ndcg@5": 0.4077053296220232,
+        "ndcg@10": 0.4371250350589193,
+        "mrr@5": 0.32575000000000004,
+        "mrr@10": 0.3380515873015873,
+        "hit@5": 0.65
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 43,
+      "source": "@@BUNDLE@@/test-plus-round-06.jsonl"
+    },
+    {
+      "round": 7,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.78,
+        "ndcg@5": 0.8196,
+        "ndcg@10": 0.8385,
+        "mrr@1": 0.78,
+        "mrr@5": 0.8065,
+        "mrr@10": 0.8139,
+        "hit@1": 0.78,
+        "hit@5": 0.86,
+        "hit@10": 0.92
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.78,
+        "ndcg@5": 0.8196238311454451,
+        "ndcg@10": 0.8384535961481717,
+        "mrr@5": 0.8065000000000001,
+        "mrr@10": 0.8139285714285713,
+        "hit@5": 0.86
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 35,
+      "source": "@@BUNDLE@@/test-plus-round-07.jsonl"
+    },
+    {
+      "round": 8,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.045,
+        "ndcg@5": 0.1705,
+        "ndcg@10": 0.3269,
+        "mrr@1": 0.045,
+        "mrr@5": 0.127,
+        "mrr@10": 0.1911,
+        "hit@1": 0.045,
+        "hit@5": 0.305,
+        "hit@10": 0.79
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.045,
+        "ndcg@5": 0.17052107829423138,
+        "ndcg@10": 0.3268643846403863,
+        "mrr@5": 0.127,
+        "mrr@10": 0.19106547619047617,
+        "hit@5": 0.305
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 48,
+      "source": "@@BUNDLE@@/test-plus-round-08.jsonl"
+    },
+    {
+      "round": 9,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.05,
+        "ndcg@5": 0.2729,
+        "ndcg@10": 0.3409,
+        "mrr@1": 0.05,
+        "mrr@5": 0.1867,
+        "mrr@10": 0.2158,
+        "hit@1": 0.05,
+        "hit@5": 0.545,
+        "hit@10": 0.75
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.05,
+        "ndcg@5": 0.2729438934886532,
+        "ndcg@10": 0.340945349694891,
+        "mrr@5": 0.18666666666666668,
+        "mrr@10": 0.21575,
+        "hit@5": 0.545
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 58,
+      "source": "@@BUNDLE@@/test-plus-round-09.jsonl"
+    },
+    {
+      "round": 10,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.025,
+        "ndcg@5": 0.2523,
+        "ndcg@10": 0.3194,
+        "mrr@1": 0.025,
+        "mrr@5": 0.1642,
+        "mrr@10": 0.1925,
+        "hit@1": 0.025,
+        "hit@5": 0.53,
+        "hit@10": 0.735
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.025,
+        "ndcg@5": 0.2522865372260705,
+        "ndcg@10": 0.319444818155264,
+        "mrr@5": 0.16425,
+        "mrr@10": 0.19252579365079367,
+        "hit@5": 0.53
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 54,
+      "source": "@@BUNDLE@@/test-plus-round-10.jsonl"
+    },
+    {
+      "round": 11,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.02,
+        "ndcg@5": 0.1923,
+        "ndcg@10": 0.311,
+        "mrr@1": 0.02,
+        "mrr@5": 0.1289,
+        "mrr@10": 0.1812,
+        "hit@1": 0.02,
+        "hit@5": 0.39,
+        "hit@10": 0.74
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.02,
+        "ndcg@5": 0.19234848538449725,
+        "ndcg@10": 0.31102553359205903,
+        "mrr@5": 0.12891666666666665,
+        "mrr@10": 0.18116071428571426,
+        "hit@5": 0.39
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 59,
+      "source": "@@BUNDLE@@/test-plus-round-11.jsonl"
+    },
+    {
+      "round": 12,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.37,
+        "ndcg@5": 0.6414,
+        "ndcg@10": 0.668,
+        "mrr@1": 0.37,
+        "mrr@5": 0.5822,
+        "mrr@10": 0.5927,
+        "hit@1": 0.37,
+        "hit@5": 0.81,
+        "hit@10": 0.895
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.37,
+        "ndcg@5": 0.6414209626037138,
+        "ndcg@10": 0.6679846784995236,
+        "mrr@5": 0.58225,
+        "mrr@10": 0.5926686507936508,
+        "hit@5": 0.81
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 66,
+      "source": "@@BUNDLE@@/test-plus-round-12.jsonl"
+    },
+    {
+      "round": 13,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.02,
+        "ndcg@5": 0.1257,
+        "ndcg@10": 0.2929,
+        "mrr@1": 0.02,
+        "mrr@5": 0.0873,
+        "mrr@10": 0.1529,
+        "hit@1": 0.02,
+        "hit@5": 0.245,
+        "hit@10": 0.78
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.02,
+        "ndcg@5": 0.1256574801336798,
+        "ndcg@10": 0.2929140519216593,
+        "mrr@5": 0.08733333333333332,
+        "mrr@10": 0.1529484126984127,
+        "hit@5": 0.245
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 78,
+      "source": "@@BUNDLE@@/test-plus-round-13.jsonl"
+    },
+    {
+      "round": 14,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.725,
+        "ndcg@5": 0.7767,
+        "ndcg@10": 0.8046,
+        "mrr@1": 0.725,
+        "mrr@5": 0.7621,
+        "mrr@10": 0.7729,
+        "hit@1": 0.725,
+        "hit@5": 0.82,
+        "hit@10": 0.91
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.725,
+        "ndcg@5": 0.7766587528625505,
+        "ndcg@10": 0.8046211085768128,
+        "mrr@5": 0.7620833333333333,
+        "mrr@10": 0.7729484126984127,
+        "hit@5": 0.82
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 74,
+      "source": "@@BUNDLE@@/test-plus-round-14.jsonl"
+    },
+    {
+      "round": 15,
+      "users": 200,
+      "candidates": 10,
+      "metrics": {
+        "ndcg@1": 0.045,
+        "ndcg@5": 0.1332,
+        "ndcg@10": 0.3067,
+        "mrr@1": 0.045,
+        "mrr@5": 0.1019,
+        "mrr@10": 0.1737,
+        "hit@1": 0.045,
+        "hit@5": 0.23,
+        "hit@10": 0.765
+      },
+      "requested_metrics": {
+        "ndcg@1": 0.045,
+        "ndcg@5": 0.133178128394592,
+        "ndcg@10": 0.30672871212838493,
+        "mrr@5": 0.10191666666666667,
+        "mrr@10": 0.17372619047619048,
+        "hit@5": 0.23
+      },
+      "history_mismatch_users": 0,
+      "independent_metrics_check": true,
+      "fully_parsed_users": 75,
+      "source": "@@BUNDLE@@/test-plus-round-15.jsonl"
+    }
+  ],
+  "history_alignment": "selected_interactions used for both prompt construction and scoring",
+  "source_data_and_settings_preserved": false,
+  "source_data_bytes_preserved": true,
+  "declared_setting_change": "Only RPP+ proposal acceptance changed relative to mg-c10-aligned-eval-v1: instruction constraint validation and exact-original fallback. Same data, source scoring, candidates, actor, LLaMA and ranker settings.",
+  "training_executed_this_job": false,
+  "evaluation_history_alignment_fixed": true,
+  "actor_training_history_alignment_fixed": false,
+  "actor_training_candidates": 10,
+  "refinement": {
+    "paper_request": "Please refine this sentence to effectively prompt LLMs for recommendations",
+    "refiner": "same frozen native LLaMA-2-7B-chat",
+    "refiner_temperature": 0.6,
+    "refiner_top_p": 0.9,
+    "refiner_max_gen_len": 256,
+    "cache": "by exact selected sentence",
+    "refine_scope": "role/reasoning/output action sentences; no history, candidates or test labels",
+    "source_BERT_PCA_action_embedding": "preserved",
+    "historical_implementation_published": false,
+    "version": 5,
+    "structured_response": "extract one unambiguous instruction; retain full raw reply",
+    "raw_refiner_replies_archived_before_validation": true,
+    "invalid_format_behavior": "archive reason and use exact original sentence",
+    "cached_proposal_trace": "@@BUNDLE@@/refinement-raw-trace.jsonl",
+    "require_cached_proposals": true,
+    "constraint_validation": "instruction-only conservative checks; no labels or scores",
+    "comparison": "same archived raw refiner proposals; no new refiner sampling"
+  }
+}

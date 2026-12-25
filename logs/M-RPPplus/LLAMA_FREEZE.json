@@ -1,0 +1,7 @@
+{
+  "all_parameters_frozen": true,
+  "parameter_sha256_before": "d1f94fdff6e34cd0e35ac6e032473fd0bd2e0b94b38bb10c6a1417ffec59de28",
+  "included_in_actor_optimizer": false,
+  "candidates": 10,
+  "actor_training_candidates": 10
+}
